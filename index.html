@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio – Noa Chevrel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- OEIL EN HAUT GAUCHE -->
+    <div class="eye">
+        <div class="pupil"></div>
+    </div>
+<!-- MENU DE NAVIGATION LATÉRAL DROIT -->
+<nav class="side-menu">
+    <a href="#hero">Accueil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#scolarite">Scolarité</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    <!-- Écran d'accès -->
+    <div id="access-screen">
+        <div class="access-box">
+            <h1>Accès Portfolio</h1>
+            <button id="enter-btn" class="btn-main">Entrer</button>
+        </div>
+    </div>
+
+    <!-- Accueil -->
+    <header class="hero" id="hero">
+        <h1 class="title">Noa Chevrel</h1>
+        <p class="subtitle">Étudiant en informatique</p>
+    </header>
+
+    <!-- Compétences -->
+    <section class="section" id="competences">
+        <h2 class="section-title">Compétences</h2>
+        <div class="grid">
+            <div class="card">Python</div>
+            <div class="card">HTML & CSS</div>
+            <div class="card">SQL</div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+<section class="section" id="projets">
+    <h2 class="section-title">Projets</h2>
+    <div class="grid">
+        <div class="card large">
+            <h3 class="project-name">To do list</h3>
+            <p class="project-desc">Gestion de tâches simple et intuitive.</p>
+            <a href="https://github.com/noachv/To-do-list" target="_blank" class="project-link">Voir le code</a>
+        </div>
+        <div class="card large">
+            <h3 class="project-name">Assistant vocal (en cours)</h3>
+            <p class="project-desc">Assistant vocal en Python pour vos commandes personnelles.</p>
+            <a href="https://github.com/noachv/Assistant-Vocal-python.git" target="_blank" class="project-link">Voir le code</a>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Scolarité -->
+    <section class="section" id="scolarite">
+        <h2 class="section-title">Scolarité</h2>
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>2022 – 2023</h3>
+                <p>Seconde</p>
+                <ul>
+                    <li>Spécialité NSI</li>
+                    <li>Mathématiques</li>
+                    <li>Physique-Chimie</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2023 – 2025</h3>
+                <p>Première & Terminale</p>
+                <ul>
+                    <li>Spécialité NSI</li>
+                    <li>Mathématiques</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Télécharger CV -->
+    <a href="test.txt" download class="btn-download-full">Télécharger mon CV</a>
+
+    <!-- Contact -->
+<section class="section"    id="contact">
+    <h2 class="section-title">Contact</h2>
+    <form class="contact-form" id="contact-form">
+        <input type="text" name="name" placeholder="Nom" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button class="btn-main" type="submit">Envoyer</button> 
+    </form>
+    <p id="success-msg" style="color:#8a2be2; display:none;">Merci, votre message a été envoyé !</p>
+</section>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+/* ------------------- RESET ------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ------------------- BODY ------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0d0816;
+    color: white;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* ------------------- ÉCRAN D’ACCÈS ------------------- */
+#access-screen {
+    position: fixed;
+    inset: 0;
+    background: #080512;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    transition: opacity 0.5s ease;
+}
+
+.access-box {
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+.access-box h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.btn-main {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    color: #8a2be2;
+    background: transparent;
+    border: 2px solid #8a2be2;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    transition: .3s;
+}
+
+.btn-main:hover {
+    background: #c084ff;
+    color: #0d0816;
+    box-shadow: 0 0 20px #8a2be2;
+}
+
+/* ------------------- HERO / TITRE ------------------- */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #c084ff;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+/* ------------------- SECTIONS ------------------- */
+.section {
+    width: 85%;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    border-left: 4px solid #8a2be2;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+/* ------------------- GRILLE CARTES ------------------- */
+.grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-top: 30px;
+}
+
+/* ------------------- CARTES PROJETS ------------------- */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 400;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 40px rgba(138, 43, 226, 0.5);
+    border-color: #8a2be2;
+}
+
+/* Nom du projet */
+.project-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* Description du projet */
+.project-desc {
+    font-size: 1rem;
+    color: #d1c4ff;
+    margin-bottom: 40px;
+}
+
+/* Bouton “Voir le code” */
+.project-link {
+    display: none;
+    padding: 10px 25px;
+    border: 2px solid #8a2be2;
+    border-radius: 12px;
+    color: #8a2be2;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.card:hover .project-link {
+    display: inline-block;
+}
+
+.project-link:hover {
+    background: #8a2be2;
+    color: #0d0816;
+    box-shadow: 0 0 20px #8a2be2;
+}
+
+/* ------------------- TIMELINE ------------------- */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline-item {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-left: 4px solid #8a2be2;
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+    font-weight: 400;
+    transition: .3s;
+}
+
+.timeline-item h3,
+.timeline-item p,
+.timeline-item li {
+    font-weight: 400;
+}
+
+.timeline-item:hover {
+    transform: translateX(5px);
+    border-color: #c084ff;
+    box-shadow: 0 0 15px #8a2be255;
+}
+
+.timeline-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.timeline-item p {
+    font-size: 1.1rem;
+    color: #c084ff;
+    margin-bottom: 5px;
+}
+
+.timeline-item ul {
+    margin-left: 20px;
+}
+
+.timeline-item li {
+    list-style: "• ";
+    margin-bottom: 5px;
+}
+
+/* ------------------- CONTACT ------------------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+textarea {
+    height: 150px;
+}
+
+/* ------------------- BOUTON TÉLÉCHARGER CV ------------------- */
+.btn-download-full {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid #8a2be2;
+    color: #8a2be2;
+    font-size: 1.2rem;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    transition: .3s;
+    text-decoration: none;
+}
+
+.btn-download-full:hover {
+    background: #8a2be2;
+    color: #0d0816;
+    box-shadow: 0 0 25px #8a2be2;
+    transform: translateY(-3px);
+}
+
+/* ------------------- ANIMATIONS ------------------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ------------------- OEIL EN HAUT GAUCHE ------------------- */
+.eye {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.pupil {
+    width: 20px;
+    height: 20px;
+    background: black;
+    border: 3px solid rgb(156,207,255);
+    border-radius: 50%;
+    transition: transform 0.05s linear;
+}
+
+
+/* ------------------- MENU LATERAL DROIT ------------------- */
+/* ------------------- MENU LATERAL DROIT ------------------- */
+.side-menu {
+    position: fixed;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 3000;
+
+    /* cacher le menu au départ */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+.side-menu a {
+    color: #c084ff;
+    background: rgba(255,255,255,0.05);
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 2px solid #8a2be2;
+    font-size: 0.95rem;
+    transition: 0.3s;
+    backdrop-filter: blur(8px);
+}
+
+.side-menu a:hover {
+    background: #8a2be2;
+    color: #0d0816;
+    box-shadow: 0 0 15px #8a2be2;
+    transform: translateX(-5px);
+}
+
+/* smooth scroll (déjà dans html) */
+html {
+    scroll-behavior: smooth;
+}
