@@ -30,8 +30,8 @@
   },
   "apropos": {
     "eyebrow": "About",
-    "titre": "About me",
-    "lead": "I have been coding since I was eleven. What started as a hobby became a calling, and the BTS SIO software track was the natural way to make it my job.",
+    "titre": "Coding since I was eleven",
+    "lead": "What started as a hobby became a calling, and the BTS SIO software track was the natural way to make it my job.",
     "paragraphes": [
       "What I enjoy most today is building business applications: understanding what an organisation needs and answering it with a reliable, easy-to-use tool. During my first-year internship, I built a website for a non-profit in Rezé on my own, from design to launch.",
       "After the BTS, I want to continue my studies in **cybersecurity**, starting in September 2027."
@@ -98,7 +98,7 @@
     ]
   },
   "competences": {
-    "eyebrow": "Skills",
+    "eyebrow": "",
     "titre": "Technical skills",
     "groupes": [
       {
@@ -108,20 +108,24 @@
           "CSS",
           "JavaScript",
           "PHP",
-          "[À COMPLÉTER]"
+          "SQL",
+          "Python",
+          "Java"
         ]
       },
       {
         "label": "Databases",
         "items": [
-          "[À COMPLÉTER]"
+          "MySQL / MariaDB",
+          "phpMyAdmin"
         ]
       },
       {
         "label": "Tools",
         "items": [
           "Git / GitHub",
-          "[À COMPLÉTER]"
+          "VS Code",
+          "FileZilla (FTP)"
         ]
       },
       {
@@ -137,7 +141,7 @@
     "certifs": []
   },
   "projets": {
-    "eyebrow": "Work",
+    "eyebrow": "",
     "titre": "Projects",
     "intro": "Each project has its own page: context, goal, role, technologies, outcome, and the E4 skills involved.",
     "filtres": {
@@ -155,7 +159,7 @@
     "filtrer": "Filter projects"
   },
   "stages": {
-    "eyebrow": "Experience",
+    "eyebrow": "",
     "titre": "Internships",
     "liste": [
       {
@@ -214,31 +218,27 @@
     "methode": [
       {
         "titre": "Automated watch",
-        "texte": "This site fetches new posts from my sources every day and lists them on the Tech watch page."
+        "texte": "This site fetches new CERT-FR publications every day and lists them on the Tech watch page."
       },
       {
         "titre": "Reference sources",
-        "texte": "[À COMPLÉTER : par exemple OWASP, CERT-FR, cybermalveillance.gouv.fr]"
+        "texte": "The OWASP website, for the Top 10 and its cheat sheets, and cybermalveillance.gouv.fr, the French government's cybercrime assistance platform."
       },
       {
         "titre": "News",
-        "texte": "[À COMPLÉTER : les sites, newsletters ou comptes que tu suis vraiment]"
-      },
-      {
-        "titre": "Practice",
-        "texte": "[À COMPLÉTER : par exemple Root-Me ou PortSwigger Web Security Academy, si tu les utilises]"
+        "texte": "The cybersecurity news sites Zataz and LeMagIT, to follow recent vulnerabilities and data breaches."
       }
     ],
-    "rythme": "[À COMPLÉTER : ton rythme de veille, par exemple 2 heures par semaine]",
+    "rythme": "Routine: a few minutes every day to skim what's new, then a closer read of the posts about web vulnerabilities.",
     "synthesesTitre": "My write-ups",
     "conclusionTitre": "Key takeaways",
-    "conclusion": "[À COMPLÉTER : à rédiger à la fin, ce que tu as appris et ce que cette veille a changé dans ta façon de coder]",
+    "conclusion": "",
     "fluxTitre": "Latest posts from the automated watch",
     "fluxVoir": "See the full watch",
     "lireSynthese": "Source"
   },
   "contact": {
-    "eyebrow": "Contact",
+    "eyebrow": "",
     "titre": "Get in touch",
     "accroche": "A question about one of my projects, or a programme to suggest",
     "email": "Email",

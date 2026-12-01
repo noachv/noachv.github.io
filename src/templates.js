@@ -140,7 +140,7 @@ function header(ctx, lang, page) {
     <nav class="nav__links" id="menu" aria-label="${esc(t.nav.principale)}">
       ${links.map(([id, label]) => `<a href="${pre}#${id}">${esc(label)}</a>`).join("\n      ")}
       <a href="${otherHref}" class="nav__lang" hreflang="${other}" lang="${other}">${esc(t.nav.autreLangue)}</a>
-      <a href="${pre}#contact" class="btn btn--gold btn--small">${esc(t.nav.contact)}</a>
+      <a href="${pre}#contact" class="btn btn--outline btn--small">${esc(t.nav.contact)}</a>
     </nav>
   </div>
 </header>`;
@@ -158,7 +158,7 @@ function footer(ctx, lang) {
 }
 
 const sectionHead = (eyebrow, titre, intro, ctx) => `<header class="section__head">
-      <p class="eyebrow">${esc(eyebrow)}</p>
+      ${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ""}
       <h2>${esc(titre)}</h2>
       ${intro ? `<p class="section__intro">${txt(intro, ctx)}</p>` : ""}
     </header>`;
@@ -246,13 +246,13 @@ function path(ctx, lang) {
   return `<section class="section" id="path">
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre, t.intro)}
-    <div class="blocs">
-      ${t.blocs.map(b => `<article class="bloc">
-        <p class="bloc__num">${esc(b.num)}</p>
+    <ol class="timeline timeline--blocs">
+      ${t.blocs.map(b => `<li>
+        <span class="timeline__date">${esc(b.num)}</span>
         <h3>${esc(b.titre)}</h3>
         <p>${txt(b.texte)}</p>
-      </article>`).join("\n      ")}
-    </div>
+      </li>`).join("\n      ")}
+    </ol>
     <ol class="timeline">
       ${t.etapes.map(e => `<li>
         <span class="timeline__date">${esc(e.dates)}</span>
@@ -308,7 +308,7 @@ function projectCard(ctx, lang, p, i) {
   return `<a class="project" href="${routes[lang].projet(p.slug)}" data-type="${esc(p.type)}">
         ${p.image ? `<img class="project__cover" src="${esc(safeUrl(p.image))}" alt="" loading="lazy">` : ""}
         <span class="project__body">
-          <span class="project__type">${String(i + 1).padStart(2, "0")} · ${esc(t.types[p.type] || p.type)} · ${esc(projectDates(p, lang))}</span>
+          <span class="project__type">${esc(t.types[p.type] || p.type)} · ${esc(projectDates(p, lang))}</span>
           <span class="project__title">${esc(c.titre)}</span>
           <span class="project__resume">${txt(c.resume)}</span>
           <span class="tags project__techs">${p.technos.map(x => `<span>${esc(x)}</span>`).join("")}</span>
@@ -397,10 +397,10 @@ function watch(ctx, lang) {
     </ol>` : `<p class="notice">${esc(ctx.textes[lang].veillePage.vide)}</p>`}
     <p><a class="link-arrow" href="${routes[lang].veille(1)}">${esc(t.fluxVoir)}</a></p>
 
-    <aside class="panel">
+    ${t.conclusion ? `<aside class="panel">
       <h3>${esc(t.conclusionTitre)}</h3>
       <p>${txt(t.conclusion)}</p>
-    </aside>
+    </aside>` : ""}
   </div>
 </section>`;
 }

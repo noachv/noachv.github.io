@@ -30,8 +30,8 @@
   },
   "apropos": {
     "eyebrow": "À propos",
-    "titre": "Qui suis-je ?",
-    "lead": "Je développe depuis la 6e. Ce qui était un passe-temps est devenu une vocation, et le BTS SIO option SLAM était le chemin naturel pour en faire mon métier.",
+    "titre": "Je code depuis la 6e",
+    "lead": "Ce qui était un passe-temps est devenu une vocation, et le BTS SIO option SLAM était le chemin naturel pour en faire mon métier.",
     "paragraphes": [
       "Aujourd'hui, ce que je préfère, c'est concevoir des applications métiers : comprendre le besoin d'une organisation et y répondre avec un outil fiable et simple à utiliser. En stage de première année, j'ai développé seul le site internet d'une association de Rezé, de la conception à la mise en ligne.",
       "Après le BTS, je souhaite poursuivre mes études dans la **cybersécurité**, à partir de septembre 2027."
@@ -98,7 +98,7 @@
     ]
   },
   "competences": {
-    "eyebrow": "Compétences",
+    "eyebrow": "",
     "titre": "Compétences techniques",
     "groupes": [
       {
@@ -108,20 +108,24 @@
           "CSS",
           "JavaScript",
           "PHP",
-          "[À COMPLÉTER]"
+          "SQL",
+          "Python",
+          "Java"
         ]
       },
       {
         "label": "Bases de données",
         "items": [
-          "[À COMPLÉTER]"
+          "MySQL / MariaDB",
+          "phpMyAdmin"
         ]
       },
       {
         "label": "Outils",
         "items": [
           "Git / GitHub",
-          "[À COMPLÉTER]"
+          "VS Code",
+          "FileZilla (FTP)"
         ]
       },
       {
@@ -137,7 +141,7 @@
     "certifs": []
   },
   "projets": {
-    "eyebrow": "Réalisations",
+    "eyebrow": "",
     "titre": "Projets",
     "intro": "Chaque projet a sa page : contexte, objectif, rôle, technologies, résultat, et les compétences E4 mobilisées.",
     "filtres": {
@@ -155,7 +159,7 @@
     "filtrer": "Filtrer les projets"
   },
   "stages": {
-    "eyebrow": "Expériences",
+    "eyebrow": "",
     "titre": "Stages",
     "liste": [
       {
@@ -214,31 +218,27 @@
     "methode": [
       {
         "titre": "Veille automatique",
-        "texte": "Ce site récupère chaque jour les nouvelles publications de mes sources et les classe sur la page Veille."
+        "texte": "Ce site récupère chaque jour les nouvelles publications du CERT-FR et les classe sur la page Veille."
       },
       {
         "titre": "Sources de référence",
-        "texte": "[À COMPLÉTER : par exemple OWASP, CERT-FR, cybermalveillance.gouv.fr]"
+        "texte": "Le site de l'OWASP, pour le Top 10 et ses fiches, et cybermalveillance.gouv.fr."
       },
       {
         "titre": "Actualité",
-        "texte": "[À COMPLÉTER : les sites, newsletters ou comptes que tu suis vraiment]"
-      },
-      {
-        "titre": "Pratique",
-        "texte": "[À COMPLÉTER : par exemple Root-Me ou PortSwigger Web Security Academy, si tu les utilises]"
+        "texte": "Les sites d'actualité cyber Zataz et LeMagIT, pour suivre les failles et les fuites de données récentes."
       }
     ],
-    "rythme": "[À COMPLÉTER : ton rythme de veille, par exemple 2 heures par semaine]",
+    "rythme": "Rythme : quelques minutes chaque jour pour parcourir les nouveautés, puis une lecture plus attentive des articles qui touchent aux failles web.",
     "synthesesTitre": "Mes synthèses",
     "conclusionTitre": "Ce que j'en retiens",
-    "conclusion": "[À COMPLÉTER : à rédiger à la fin, ce que tu as appris et ce que cette veille a changé dans ta façon de coder]",
+    "conclusion": "",
     "fluxTitre": "Derniers articles de la veille automatique",
     "fluxVoir": "Voir toute la veille",
     "lireSynthese": "Source"
   },
   "contact": {
-    "eyebrow": "Contact",
+    "eyebrow": "",
     "titre": "Me contacter",
     "accroche": "Une question sur un de mes projets, ou une formation à me proposer",
     "email": "E-mail",
