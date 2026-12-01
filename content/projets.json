@@ -185,7 +185,7 @@
   },
   {
     "slug": "portfolio",
-    "actif": true,
+    "actif": false,
     "type": "personnel",
     "dates": {
       "debut": "2026-11",
