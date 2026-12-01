@@ -70,6 +70,78 @@
     ]
   },
   {
+    "slug": "r3st0-critiques-restaurants",
+    "type": "formation",
+    "dates": {
+      "debut": "2026-09",
+      "fin": "2026-11"
+    },
+    "equipe": 2,
+    "technos": [
+      "PHP",
+      "MVC",
+      "PDO",
+      "MariaDB",
+      "HTML",
+      "CSS",
+      "Git / GitLab"
+    ],
+    "image": "",
+    "liens": {
+      "site": "",
+      "code": "prive",
+      "doc": ""
+    },
+    "fr": {
+      "titre": "r3st0.fr, site de critiques de restaurants",
+      "resume": "Évolution en binôme d'une application web PHP en MVC : sécurité des comptes, recherche, notes et types de cuisine, en trois itérations.",
+      "duree": "AP de 2e année · 3 itérations",
+      "contexte": "Projet d'atelier de professionnalisation du premier semestre. r3st0.fr est un site de critiques de restaurants, dans l'esprit de TheFork ou Tripadvisor. L'application PHP existante (architecture MVC, accès aux données par des classes DAO) devait être installée, comprise, puis fiabilisée et enrichie. Le travail se faisait en binôme sur GitLab, comme en entreprise : tickets, branches, merge requests relues par l'équipier.",
+      "objectif": "Rendre le site plus sûr et plus utile : protéger les comptes, fiabiliser la recherche et l'affichage des notes, puis ajouter les types de cuisine.",
+      "role": "J'ai sécurisé les mots de passe : hachage avec password_hash à l'inscription, vérification avec password_verify à la connexion et migration SQL de la colonne. J'ai retiré les identifiants de base de données du code au profit de variables d'environnement, et supprimé l'affichage du mot de passe. J'ai aussi développé la validation côté serveur du code postal avec un script de test, une page pour les actions inconnues et un message pour les recherches sans résultat. Enfin, j'ai relu et intégré les merge requests de mon équipier et rédigé la documentation des itérations 2 et 3.",
+      "resultat": "Trois itérations livrées sur GitLab (92 commits). Les mots de passe sont stockés hachés, les identifiants de base de données ne sont plus dans le code, et la recherche gère les erreurs de saisie et les types de cuisine. Le dépôt est privé."
+    },
+    "en": {
+      "titre": "r3st0.fr, a restaurant review website",
+      "resume": "Pair project evolving an MVC PHP web application: account security, search, ratings and cuisine types, over three iterations.",
+      "duree": "Second-year coursework project · 3 iterations",
+      "contexte": "First-semester professional workshop project. r3st0.fr is a restaurant review website, in the spirit of TheFork or Tripadvisor. The existing PHP application (MVC architecture, data access through DAO classes) had to be installed, understood, then made more reliable and extended. We worked in pairs on GitLab, as in a company: issues, branches, merge requests reviewed by the teammate.",
+      "objectif": "Make the site safer and more useful: protect accounts, make search and ratings reliable, then add cuisine types.",
+      "role": "I secured passwords: hashing with password_hash at sign-up, checking with password_verify at login, and an SQL migration of the column. I removed database credentials from the code in favour of environment variables, and stopped the password from being displayed. I also built server-side postcode validation with a test script, a page for unknown actions and a message for searches with no results. Finally, I reviewed and merged my teammate's merge requests and wrote the documentation for iterations 2 and 3.",
+      "resultat": "Three iterations delivered on GitLab (92 commits). Passwords are stored hashed, database credentials are no longer in the code, and search handles input errors and cuisine types. The repository is private."
+    },
+    "competences": [
+      {
+        "code": "C1.3",
+        "pourquoi": {
+          "fr": "J'ai sécurisé la connexion : mots de passe hachés à l'inscription et vérifiés avec password_verify.",
+          "en": "I secured login: passwords hashed at sign-up and checked with password_verify."
+        }
+      },
+      {
+        "code": "C2.3",
+        "pourquoi": {
+          "fr": "J'ai traité des tickets d'évolution et de correction : mots de passe (I2-02), action inconnue (I2-01), code postal (I2-05), recherche sans résultat (I2-09).",
+          "en": "I handled change and fix tickets: passwords (I2-02), unknown action (I2-01), postcode (I2-05), searches with no results (I2-09)."
+        }
+      },
+      {
+        "code": "C4.2",
+        "pourquoi": {
+          "fr": "Le travail était planifié en itérations et en tickets GitLab, avec une branche et une merge request par ticket.",
+          "en": "Work was planned in iterations and GitLab issues, with one branch and one merge request per issue."
+        }
+      },
+      {
+        "code": "C5.1",
+        "pourquoi": {
+          "fr": "J'ai écrit un script de test pour la validation du code postal et documenté les scénarios d'acceptation.",
+          "en": "I wrote a test script for postcode validation and documented the acceptance scenarios."
+        }
+      }
+    ]
+  },
+  {
     "slug": "portfolio",
     "type": "personnel",
     "dates": {
