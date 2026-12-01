@@ -1,6 +1,7 @@
 // Modèles HTML du site. Chaque fonction reçoit les données et renvoie du HTML.
 // Règle de sécurité : tout texte venant des données passe par esc() ou txt() avant d'être affiché.
 "use strict";
+const { articleCover, syntheseCover } = require("./covers");
 
 const LANGS = ["fr", "en"];
 const TODO = /\[À COMPLÉTER[^\]]*\]/g;
@@ -58,7 +59,6 @@ const routes = {
     home: "/",
     projet: s => `/projets/${s}/`,
     veille: n => (n > 1 ? `/veille/page/${n}/` : "/veille/"),
-    article: id => `/veille/${id}/`,
     legal: "/mentions-legales/",
     privacy: "/confidentialite/"
   },
@@ -66,7 +66,6 @@ const routes = {
     home: "/en/",
     projet: s => `/en/projects/${s}/`,
     veille: n => (n > 1 ? `/en/tech-watch/page/${n}/` : "/en/tech-watch/"),
-    article: id => `/en/tech-watch/${id}/`,
     legal: "/en/legal-notice/",
     privacy: "/en/privacy/"
   }
@@ -199,7 +198,7 @@ function home(ctx, lang) {
         <span class="bulletin__status">${esc(t.hero.bulletinStatut)}</span>
       </div>
       <ol class="bulletin__list">
-        ${latest.map(a => `<li class="bulletin__item"><a href="${r.article(a.id)}">
+        ${latest.map(a => `<li class="bulletin__item"><a href="${esc(safeUrl(a.lien))}" target="_blank" rel="noopener noreferrer">
           <span class="bulletin__meta">${esc(formatDate(a.date, lang) || ctx.textes[lang].veillePage.dateInconnue)} · ${esc(a.source)}</span>
           <span class="bulletin__name">${esc(a.titre)}</span>
         </a></li>`).join("\n        ")}
@@ -365,7 +364,7 @@ function synthese(ctx, lang) {
 
 function watch(ctx, lang) {
   const t = ctx.textes[lang].veille;
-  const latest = ctx.veille.articles.slice(0, 5);
+  const latest = ctx.veille.articles.slice(0, 3);
   const syntheses = ctx.syntheses;
   return `<section class="section" id="watch">
   <div class="container">
@@ -382,20 +381,22 @@ function watch(ctx, lang) {
     <p class="method-note">${txt(t.rythme)}</p>
 
     ${syntheses.length ? `<h3 class="subhead">${esc(t.synthesesTitre)}</h3>
-    <ol class="feed">
-      ${syntheses.map(s => `<li class="feed__item">
-        <p class="feed__meta">${esc(s.date)} · ${esc(s.categorie[lang])}</p>
-        <h4>${esc(s.titre[lang])}</h4>
-        <p>${txt(s.resume[lang])}</p>
-        <a class="link-arrow" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(t.lireSynthese)} : ${esc(s.source)}</a>
-      </li>`).join("\n      ")}
-    </ol>` : ""}
+    <ul class="vcards vcards--2">
+      ${syntheses.map(s => vcard(ctx, lang, {
+        href: s.url,
+        cover: syntheseCover(s),
+        meta: `${s.date} · ${s.source}`,
+        titre: s.titre[lang],
+        texte: s.resume[lang],
+        long: true
+      })).join("\n      ")}
+    </ul>` : ""}
 
     <h3 class="subhead">${esc(t.fluxTitre)}</h3>
-    ${latest.length ? `<ol class="feed">
-      ${latest.map(a => feedItem(ctx, lang, a)).join("\n      ")}
-    </ol>` : `<p class="notice">${esc(ctx.textes[lang].veillePage.vide)}</p>`}
-    <p><a class="link-arrow" href="${routes[lang].veille(1)}">${esc(t.fluxVoir)}</a></p>
+    ${latest.length ? `<ul class="vcards">
+      ${latest.map(a => articleCard(ctx, lang, a)).join("\n      ")}
+    </ul>` : `<p class="notice">${esc(ctx.textes[lang].veillePage.vide)}</p>`}
+    <p class="vcards__foot">${sourcesLine(ctx, lang)} · <a class="link-arrow" href="${routes[lang].veille(1)}">${esc(t.fluxVoir)}</a></p>
 
     ${t.conclusion ? `<aside class="panel">
       <h3>${esc(t.conclusionTitre)}</h3>
@@ -405,13 +406,40 @@ function watch(ctx, lang) {
 </section>`;
 }
 
-function feedItem(ctx, lang, a) {
-  const tv = ctx.textes[lang].veillePage;
-  return `<li class="feed__item">
-        <p class="feed__meta">${esc(formatDate(a.date, lang) || tv.dateInconnue)} · ${esc(a.source)}</p>
-        <h4><a href="${routes[lang].article(a.id)}">${esc(a.titre)}</a></h4>
-        ${a.description ? `<p>${esc(a.description.length > 220 ? a.description.slice(0, 220) + "…" : a.description)}</p>` : ""}
+// Carte de veille : couverture, date et source, titre, extrait, lien vers l'article d'origine.
+function vcard(ctx, lang, { href, cover, meta, titre, texte, long }) {
+  const t = ctx.textes[lang].veille;
+  const max = long ? 420 : 170;
+  const extrait = texte && texte.length > max ? texte.slice(0, max).trimEnd() + "…" : texte;
+  return `<li class="vcard${long ? " vcard--long" : ""}">
+        <a class="vcard__link" href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">
+          <span class="vcard__cover">${cover}<span class="vcard__open" aria-hidden="true">↗</span></span>
+          <span class="vcard__body">
+            <span class="vcard__meta">${esc(meta)}</span>
+            <span class="vcard__title">${esc(titre)}</span>
+            ${extrait ? `<span class="vcard__text">${esc(extrait)}</span>` : ""}
+            <span class="vcard__more">${esc(t.lireArticle)}</span>
+          </span>
+        </a>
       </li>`;
+}
+
+function articleCard(ctx, lang, a) {
+  const tv = ctx.textes[lang].veillePage;
+  return vcard(ctx, lang, {
+    href: a.lien,
+    cover: articleCover(a),
+    meta: `${formatDate(a.date, lang) || tv.dateInconnue} · ${a.source}`,
+    titre: a.titre,
+    texte: a.description
+  });
+}
+
+function sourcesLine(ctx, lang) {
+  const tv = ctx.textes[lang].veillePage;
+  const { majLe } = ctx.veille;
+  const sources = [...new Set(ctx.sources.map(s => s.nom.split(" · ")[0]))].join(", ");
+  return `${esc(tv.sources)} ${esc(sources)}${majLe ? ` · ${esc(tv.majLe)} ${esc(formatDate(majLe, lang))}` : ""}`;
 }
 
 function contact(ctx, lang) {
@@ -499,15 +527,14 @@ function projectPage(ctx, lang, p) {
   };
 }
 
-/* ---------- Veille automatique (M3) ---------- */
+/* ---------- Pages de veille (M3) ---------- */
 
 function veillePages(ctx, lang) {
   const t = ctx.textes[lang].veillePage;
   const r = routes[lang];
-  const { articles, erreurs, majLe } = ctx.veille;
+  const { articles, erreurs } = ctx.veille;
   const per = ctx.site.veilleParPage;
   const total = Math.max(1, Math.ceil(articles.length / per));
-  const sources = ctx.sources.map(s => esc(s.nom)).join(", ");
   const pages = [];
 
   for (let n = 1; n <= total; n++) {
@@ -523,12 +550,12 @@ function veillePages(ctx, lang) {
     <p class="eyebrow">${esc(ctx.textes[lang].veille.eyebrow)}</p>
     <h1>${esc(t.titre)}</h1>
     <p class="lead">${esc(t.intro)}</p>
-    <p class="muted">${esc(t.sources)} ${sources}${majLe ? ` · ${esc(t.majLe)} ${esc(formatDate(majLe, lang))}` : ""}</p>
+    <p class="muted">${sourcesLine(ctx, lang)}</p>
   </header>
   ${erreurs.length ? `<div class="notice notice--error" role="status"><p>${esc(t.erreur)}</p><ul>${erreurs.map(e => `<li>${esc(e.source)}</li>`).join("")}</ul></div>` : ""}
-  ${slice.length ? `<ol class="feed">
-      ${slice.map(a => feedItem(ctx, lang, a)).join("\n      ")}
-  </ol>` : `<p class="notice">${esc(t.vide)}</p>`}
+  ${slice.length ? `<ul class="vcards">
+      ${slice.map(a => articleCard(ctx, lang, a)).join("\n      ")}
+  </ul>` : `<p class="notice">${esc(t.vide)}</p>`}
   ${pager}
 </section>`;
 
@@ -541,27 +568,6 @@ function veillePages(ctx, lang) {
     });
   }
 
-  // Une page de détail par article. Contenu repris de la source : non indexé.
-  for (const a of articles) {
-    const body = `<article class="page container">
-  <p><a class="link-back" href="${r.veille(1)}">← ${esc(t.retour)}</a></p>
-  <header class="page__head">
-    <p class="eyebrow">${esc(formatDate(a.date, lang) || t.dateInconnue)} · ${esc(a.source)}</p>
-    <h1>${esc(a.titre)}</h1>
-  </header>
-  ${a.description ? `<p>${esc(a.description)}</p>` : ""}
-  <p class="muted">${esc(t.avertissement)}</p>
-  <p><a class="btn btn--gold" href="${esc(safeUrl(a.lien))}" target="_blank" rel="noopener noreferrer">${esc(t.lireSource)}</a></p>
-</article>`;
-    pages.push({
-      path: r.article(a.id),
-      alternates: both(rr => rr.article(a.id)),
-      title: `${a.titre} · ${t.titre}`,
-      description: a.description || a.titre,
-      noindex: true,
-      body
-    });
-  }
   return pages;
 }
 

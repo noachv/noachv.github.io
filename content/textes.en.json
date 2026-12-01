@@ -25,7 +25,7 @@
     "ctaProjets": "See my projects",
     "ctaCv": "Download my CV",
     "bulletinTitre": "Cyber watch",
-    "bulletinStatut": "updated daily",
+    "bulletinStatut": "CERT-FR",
     "bulletinVoir": "Full watch"
   },
   "apropos": {
@@ -217,8 +217,8 @@
     "methodeTitre": "How I keep watch",
     "methode": [
       {
-        "titre": "Automated watch",
-        "texte": "This site fetches new CERT-FR publications every day and lists them on the Tech watch page."
+        "titre": "Official alerts",
+        "texte": "I follow the alerts and news bulletins of CERT-FR, the incident response team of ANSSI, France's cybersecurity agency."
       },
       {
         "titre": "Reference sources",
@@ -233,9 +233,10 @@
     "synthesesTitre": "My write-ups",
     "conclusionTitre": "Key takeaways",
     "conclusion": "These readings showed me that most web vulnerabilities do not come from sophisticated attacks but from oversights: a missing access check, a bad setting, an outdated PHP version, or data kept for no reason, like the security codes in the Cleverbridge breach. When you build software, responsibility does not stop at the code you write: it includes configuration, updates and the choice of what data to keep. For the association's website, I am going to check which PHP version runs on OVH, make sure every admin page checks permissions, and keep only what is useful from the contact form messages. This watch also confirms that I want to continue in cybersecurity: understanding how applications are attacked is the best way to learn how to protect them.",
-    "fluxTitre": "Latest posts from the automated watch",
-    "fluxVoir": "See the full watch",
-    "lireSynthese": "Source"
+    "fluxTitre": "Latest publications I follow",
+    "fluxVoir": "All publications",
+    "lireSynthese": "Source",
+    "lireArticle": "Read the article"
   },
   "contact": {
     "eyebrow": "",
@@ -266,12 +267,12 @@
     "image": "Project screenshot"
   },
   "veillePage": {
-    "titre": "Automated cybersecurity watch",
-    "description": "The latest posts from reference cybersecurity sources, fetched automatically every day.",
-    "intro": "This page updates itself every day: a bot reads my sources' RSS feeds, stores new posts without duplicates, then rebuilds the site. Posts are shown in their original language.",
+    "titre": "My cybersecurity watch",
+    "description": "The latest CERT-FR alerts and news I follow, linked to my watch topic on web application vulnerabilities.",
+    "intro": "The latest CERT-FR alerts and news I follow, linked to my watch topic on web application vulnerabilities. Posts are shown in their original language.",
     "sources": "Sources:",
     "majLe": "Last addition:",
-    "vide": "No posts yet. The first collection will happen at the next automatic update.",
+    "vide": "No publications yet.",
     "erreur": "Some sources could not be read during the last update:",
     "precedent": "Previous page",
     "suivant": "Next page",
@@ -307,7 +308,7 @@
       {
         "titre": "Intellectual property",
         "paragraphes": [
-          "The texts and visuals on this site belong to Noa Chevrel unless stated otherwise. Trademarks and logos belong to their owners. Posts in the automated watch belong to their sources, which are credited and linked on every page."
+          "The texts and visuals on this site belong to Noa Chevrel unless stated otherwise. Trademarks and logos belong to their owners. Articles cited in the watch belong to their sources, which are credited and linked on every card."
         ]
       },
       {

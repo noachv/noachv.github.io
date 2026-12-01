@@ -1,7 +1,10 @@
 [
   {
     "date": "Nov. 2026",
-    "categorie": { "fr": "Fuite de données", "en": "Data breach" },
+    "categorie": {
+      "fr": "Fuite de données",
+      "en": "Data breach"
+    },
     "titre": {
       "fr": "Cleverbridge : des données de cartes bancaires copiées, cryptogramme compris",
       "en": "Cleverbridge: card data copied, security code included"
@@ -11,11 +14,19 @@
       "en": "Online payment platform Cleverbridge detected an intrusion on 4 November 2026. Attackers copied card numbers, expiry dates and security codes, and customers were only notified 16 days later. How the attackers got in and how long they stayed are still unknown. What strikes me: the security code should never be stored after a payment. The case illustrates the OWASP Top 10's cryptographic failures (A04) and logging failures (A09)."
     },
     "source": "Zataz",
-    "url": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/"
+    "url": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
+    "visuel": {
+      "code": "FUITE",
+      "icone": "cadenas",
+      "theme": "or"
+    }
   },
   {
     "date": "Oct. 2026",
-    "categorie": { "fr": "Vulnérabilité", "en": "Vulnerability" },
+    "categorie": {
+      "fr": "Vulnérabilité",
+      "en": "Vulnerability"
+    },
     "titre": {
       "fr": "Failles critiques dans PHP : exécution de code à distance",
       "en": "Critical PHP flaws: remote code execution"
@@ -25,11 +36,19 @@
       "en": "CERT-FR warns about two critical PHP flaws that let an attacker run code on the server. All versions from 5.x to 8.1, which are no longer maintained, are affected, as well as 8.2 to 8.5 before the latest patches. Exploitation attempts have been observed. The only real protection is moving to a maintained, up-to-date version. It is the language of the website I built during my internship: well-written code is not enough if the language running it is vulnerable."
     },
     "source": "CERT-FR (ANSSI)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/"
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+    "visuel": {
+      "code": "ALE-014",
+      "icone": "alerte",
+      "theme": "or"
+    }
   },
   {
     "date": "Oct. 2026",
-    "categorie": { "fr": "Prévention", "en": "Prevention" },
+    "categorie": {
+      "fr": "Prévention",
+      "en": "Prevention"
+    },
     "titre": {
       "fr": "Fuite de données personnelles : les risques pour les victimes",
       "en": "Personal data breaches: the risks for victims"
@@ -39,11 +58,19 @@
       "en": "This guide explains that a data breach can hit any organisation, non-profits included, and expose victims to targeted phishing, scams and identity theft. It recommends sharing as little data as possible, using a different password for each site and turning on two-factor authentication. Under French law, unauthorised access to a computer system carries 3 to 5 years in prison. Nearly one in two French people were told about a leak of their data within a year."
     },
     "source": "cybermalveillance.gouv.fr",
-    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles"
+    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles",
+    "visuel": {
+      "code": "DONNÉES",
+      "icone": "bouclier",
+      "theme": "vert"
+    }
   },
   {
     "date": "2025",
-    "categorie": { "fr": "OWASP", "en": "OWASP" },
+    "categorie": {
+      "fr": "OWASP",
+      "en": "OWASP"
+    },
     "titre": {
       "fr": "Le Top 10 OWASP 2025 : ce qui change",
       "en": "The OWASP Top 10 2025: what's changed"
@@ -53,6 +80,11 @@
       "en": "Broken access control remains the number one risk. Security misconfiguration climbs from 5th to 2nd place, and two categories are new: software supply chain failures and mishandling of exceptional conditions. Injection (SQL, XSS) drops to 5th place but still has the most published vulnerabilities. My takeaway: the most common flaws come from oversights, not sophisticated attacks."
     },
     "source": "OWASP",
-    "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/"
+    "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+    "visuel": {
+      "code": "TOP 10",
+      "icone": "liste",
+      "theme": "creme"
+    }
   }
 ]
