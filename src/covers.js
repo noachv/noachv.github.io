@@ -68,4 +68,10 @@ function syntheseCover(s) {
   return cover({ code: v.code || s.source, label: s.source, icone: v.icone, theme: v.theme, seed: s.url });
 }
 
-module.exports = { articleCover, syntheseCover };
+// Couverture d'un projet sans capture (champ « visuel » dans content/projets.json).
+function projetCover(p, label) {
+  const v = p.visuel || {};
+  return cover({ code: v.code || p.technos[0], label, icone: v.icone, theme: v.theme, seed: p.slug });
+}
+
+module.exports = { articleCover, syntheseCover, projetCover };

@@ -14,7 +14,7 @@
       "PHP",
       "OVH"
     ],
-    "image": "",
+    "image": "/img/aadsp/admin-accueil.webp",
     "liens": {
       "site": "https://aadsp44.fr",
       "code": "prive",
@@ -65,6 +65,41 @@
         "pourquoi": {
           "fr": "J'ai mis le site en ligne sur un hébergement OVH (aadsp44.fr).",
           "en": "I deployed the website on OVH hosting (aadsp44.fr)."
+        }
+      }
+    ],
+    "captures": [
+      {
+        "src": "/img/aadsp/admin-accueil.webp",
+        "alt": {
+          "fr": "Page d'accueil du site de l'association en mode édition, avec des boutons d'édition sur chaque texte et le bandeau d'administration en bas",
+          "en": "The association's home page in edit mode, with edit buttons on every text and the admin bar at the bottom"
+        },
+        "legende": {
+          "fr": "**Mode édition de l'accueil.** Une fois connecté, chaque texte, bouton et lien a son crayon d'édition. Le bandeau du bas donne accès aux textes de la page et à la déconnexion, et un bouton permet de changer les images du diaporama.",
+          "en": "**Home page in edit mode.** Once logged in, every text, button and link gets an edit pencil. The bottom bar gives access to the page's texts and to logging out, and a button changes the slideshow images."
+        }
+      },
+      {
+        "src": "/img/aadsp/admin-agenda.png",
+        "alt": {
+          "fr": "Agenda mensuel de l'association en mode édition, avec les boutons Ajouter un événement et Gérer l'agenda et un bouton de suppression sur chaque événement",
+          "en": "The association's monthly calendar in edit mode, with Add an event and Manage the calendar buttons and a delete button on each event"
+        },
+        "legende": {
+          "fr": "**Gestion de l'agenda.** L'association ajoute, modifie et supprime ses événements directement depuis le calendrier mensuel.",
+          "en": "**Managing the calendar.** The association adds, edits and deletes its events directly from the monthly calendar."
+        }
+      },
+      {
+        "src": "/img/aadsp/admin-pied-de-page.png",
+        "alt": {
+          "fr": "Pied de page du site en mode édition : présentation, navigation, coordonnées et ressources, chacun avec son bouton d'édition",
+          "en": "The site footer in edit mode: description, navigation, contact details and resources, each with its edit button"
+        },
+        "legende": {
+          "fr": "**Pied de page modifiable.** La présentation, les liens de navigation et les coordonnées de l'association se modifient aussi sans toucher au code.",
+          "en": "**Editable footer.** The description, navigation links and contact details can also be changed without touching the code."
         }
       }
     ]
@@ -139,7 +174,12 @@
           "en": "I wrote a test script for postcode validation and documented the acceptance scenarios."
         }
       }
-    ]
+    ],
+    "visuel": {
+      "code": "PHP · MVC",
+      "icone": "cadenas",
+      "theme": "or"
+    }
   },
   {
     "slug": "portfolio",
@@ -210,6 +250,11 @@
           "en": "The site presents my background, projects and professional contacts."
         }
       }
-    ]
+    ],
+    "visuel": {
+      "code": "FR / EN",
+      "icone": "actu",
+      "theme": "vert"
+    }
   }
 ]

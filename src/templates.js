@@ -1,7 +1,7 @@
 // Modèles HTML du site. Chaque fonction reçoit les données et renvoie du HTML.
 // Règle de sécurité : tout texte venant des données passe par esc() ou txt() avant d'être affiché.
 "use strict";
-const { articleCover, syntheseCover } = require("./covers");
+const { articleCover, syntheseCover, projetCover } = require("./covers");
 
 const LANGS = ["fr", "en"];
 const TODO = /\[À COMPLÉTER[^\]]*\]/g;
@@ -305,7 +305,9 @@ function projectCard(ctx, lang, p, i) {
   const t = ctx.textes[lang].projets;
   const c = p[lang];
   return `<a class="project" href="${routes[lang].projet(p.slug)}" data-type="${esc(p.type)}">
-        ${p.image ? `<img class="project__cover" src="${esc(safeUrl(p.image))}" alt="" loading="lazy">` : ""}
+        ${p.image
+          ? `<img class="project__cover" src="${esc(safeUrl(p.image))}" alt="" loading="lazy">`
+          : `<span class="project__cover">${projetCover(p, t.types[p.type] || p.type)}</span>`}
         <span class="project__body">
           <span class="project__type">${esc(t.types[p.type] || p.type)} · ${esc(projectDates(p, lang))}</span>
           <span class="project__title">${esc(c.titre)}</span>
@@ -494,7 +496,7 @@ function projectPage(ctx, lang, p) {
     <div><dt>${esc(t.technos)}</dt><dd><span class="tags">${p.technos.map(x => `<span>${esc(x)}</span>`).join("")}</span></dd></div>
   </dl>
 
-  ${p.image ? `<img class="page__image" src="${esc(safeUrl(p.image))}" alt="${esc(t.image)} : ${esc(c.titre)}">` : ""}
+  ${p.image && !(p.captures || []).length ? `<img class="page__image" src="${esc(safeUrl(p.image))}" alt="${esc(t.image)} : ${esc(c.titre)}">` : ""}
 
   <div class="page__sections">
     <section><h2>${esc(t.contexte)}</h2><p>${txt(c.contexte)}</p></section>
@@ -502,6 +504,14 @@ function projectPage(ctx, lang, p) {
     <section><h2>${esc(t.role)}</h2><p>${txt(c.role)}</p></section>
     <section><h2>${esc(t.resultat)}</h2><p>${txt(c.resultat)}</p></section>
   </div>
+
+  ${(p.captures || []).length ? `<section class="shots">
+    <h2>${esc(t.captures)}</h2>
+    ${p.captures.map(s => `<figure class="shot">
+      <a href="${esc(safeUrl(s.src))}" target="_blank" rel="noopener"><img src="${esc(safeUrl(s.src))}" alt="${esc(s.alt[lang])}" loading="lazy"></a>
+      <figcaption>${txt(s.legende[lang])}</figcaption>
+    </figure>`).join("\n    ")}
+  </section>` : ""}
 
   ${liens.length ? `<section class="page__links"><h2>${esc(t.liens)}</h2><p class="btn-row">${liens.join("\n    ")}</p></section>` : ""}
 

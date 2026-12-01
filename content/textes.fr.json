@@ -264,7 +264,8 @@
     "doc": "Documentation",
     "competencesTitre": "Compétences E4 mobilisées",
     "competencesIntro": "Chaque compétence est justifiée par un élément que je peux montrer et expliquer.",
-    "image": "Capture du projet"
+    "image": "Capture du projet",
+    "captures": "Captures de l'interface d'administration"
   },
   "veillePage": {
     "titre": "Ma veille en cybersécurité",

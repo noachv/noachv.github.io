@@ -264,7 +264,8 @@
     "doc": "Documentation",
     "competencesTitre": "E4 skills involved",
     "competencesIntro": "Each skill is backed by something I can show and explain.",
-    "image": "Project screenshot"
+    "image": "Project screenshot",
+    "captures": "Admin interface screenshots"
   },
   "veillePage": {
     "titre": "My cybersecurity watch",

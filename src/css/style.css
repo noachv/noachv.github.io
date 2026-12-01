@@ -239,7 +239,8 @@ mark.todo { background: rgba(212, 175, 55, .14); color: var(--accent); padding: 
 .project[hidden] { display: none; }
 .project:hover { border-color: var(--line-strong); background: #201e1b; color: inherit; }
 .project:hover .project__more { color: var(--accent); }
-.project__cover { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border-bottom: 1px solid var(--line); }
+.project__cover { display: block; aspect-ratio: 8 / 3; width: 100%; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+.project__cover .vcard__svg { width: 100%; height: 100%; }
 .project__body { padding: 24px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
 .project__type { font-family: var(--mono); font-size: 12px; color: var(--text-3); font-variant-numeric: tabular-nums; }
 .project__title { font-family: var(--serif); font-size: 24px; line-height: 1.2; color: var(--text); }
@@ -374,6 +375,13 @@ mark.todo { background: rgba(212, 175, 55, .14); color: var(--accent); padding: 
 .page__image { border-radius: var(--r-card); border: 1px solid var(--line); margin: 32px 0; }
 .page__sections { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
 .page__links h2 { margin-bottom: 16px; }
+
+.shots { margin-top: 48px; }
+.shots h2 { margin-bottom: 20px; }
+.shot { margin: 0 0 32px; }
+.shot img { width: 100%; border-radius: var(--r-card); border: 1px solid var(--line); background: var(--card); }
+.shot a { display: block; border-radius: var(--r-card); }
+.shot figcaption { margin-top: 12px; font-size: 15px; color: var(--text-2); max-width: 760px; }
 
 .facts { display: grid; grid-template-columns: auto auto 1fr; gap: 24px 48px; margin: 0; padding: 20px 0; border-block: 1px solid var(--line); }
 .facts dt { font-size: 13px; color: var(--text-3); margin-bottom: 4px; }
