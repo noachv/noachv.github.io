@@ -39,7 +39,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+/* Le défilement animé vers les sections est géré par src/js/main.js (plus lent que celui du navigateur). */
+html { scroll-padding-top: 72px; }
+section[tabindex="-1"]:focus { outline: none; }
 
 body {
   margin: 0;
@@ -358,7 +360,6 @@ mark.todo { background: rgba(212, 175, 55, .14); color: var(--accent); padding: 
 .footer a:hover { color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
 
