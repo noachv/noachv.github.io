@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "date": "Nov. 2026",
+    "categorie": { "fr": "Fuite de données", "en": "Data breach" },
+    "titre": {
+      "fr": "Cleverbridge : des données de cartes bancaires copiées, cryptogramme compris",
+      "en": "Cleverbridge: card data copied, security code included"
+    },
+    "resume": {
+      "fr": "La plateforme de paiement en ligne Cleverbridge a détecté une intrusion le 4 novembre 2026. Les pirates ont copié des numéros de cartes, leurs dates d'expiration et leurs cryptogrammes, et les clients n'ont été prévenus que 16 jours plus tard. L'entrée des pirates et la durée de leur présence restent inconnues. Le point qui m'interroge : le cryptogramme ne devrait jamais être conservé après un paiement. Ce cas illustre les défaillances cryptographiques (A04) et le manque de journalisation (A09) du Top 10 OWASP.",
+      "en": "Online payment platform Cleverbridge detected an intrusion on 4 November 2026. Attackers copied card numbers, expiry dates and security codes, and customers were only notified 16 days later. How the attackers got in and how long they stayed are still unknown. What strikes me: the security code should never be stored after a payment. The case illustrates the OWASP Top 10's cryptographic failures (A04) and logging failures (A09)."
+    },
+    "source": "Zataz",
+    "url": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/"
+  },
+  {
+    "date": "Oct. 2026",
+    "categorie": { "fr": "Vulnérabilité", "en": "Vulnerability" },
+    "titre": {
+      "fr": "Failles critiques dans PHP : exécution de code à distance",
+      "en": "Critical PHP flaws: remote code execution"
+    },
+    "resume": {
+      "fr": "Le CERT-FR alerte sur deux failles critiques de PHP qui permettent à un attaquant d'exécuter du code sur le serveur. Toutes les versions 5.x à 8.1, qui ne sont plus maintenues, sont touchées, ainsi que les 8.2 à 8.5 avant les derniers correctifs. Des tentatives d'exploitation ont été observées. La seule vraie protection est de passer à une version maintenue et à jour. C'est le langage du site que j'ai développé en stage : un code bien écrit ne suffit pas si le langage qui l'exécute est vulnérable.",
+      "en": "CERT-FR warns about two critical PHP flaws that let an attacker run code on the server. All versions from 5.x to 8.1, which are no longer maintained, are affected, as well as 8.2 to 8.5 before the latest patches. Exploitation attempts have been observed. The only real protection is moving to a maintained, up-to-date version. It is the language of the website I built during my internship: well-written code is not enough if the language running it is vulnerable."
+    },
+    "source": "CERT-FR (ANSSI)",
+    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/"
+  },
+  {
+    "date": "Oct. 2026",
+    "categorie": { "fr": "Prévention", "en": "Prevention" },
+    "titre": {
+      "fr": "Fuite de données personnelles : les risques pour les victimes",
+      "en": "Personal data breaches: the risks for victims"
+    },
+    "resume": {
+      "fr": "Cette fiche réflexe explique qu'une fuite de données peut toucher n'importe quel organisme, association comprise, et exposer les victimes à l'hameçonnage ciblé, aux arnaques et à l'usurpation d'identité. Elle conseille de limiter les données confiées, d'utiliser un mot de passe différent par site et d'activer la double authentification. Côté loi, l'accès frauduleux à un système informatique est puni de 3 à 5 ans de prison. Près d'un Français sur deux a été informé d'une fuite de ses données en un an.",
+      "en": "This guide explains that a data breach can hit any organisation, non-profits included, and expose victims to targeted phishing, scams and identity theft. It recommends sharing as little data as possible, using a different password for each site and turning on two-factor authentication. Under French law, unauthorised access to a computer system carries 3 to 5 years in prison. Nearly one in two French people were told about a leak of their data within a year."
+    },
+    "source": "cybermalveillance.gouv.fr",
+    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles"
+  },
+  {
+    "date": "2025",
+    "categorie": { "fr": "OWASP", "en": "OWASP" },
+    "titre": {
+      "fr": "Le Top 10 OWASP 2025 : ce qui change",
+      "en": "The OWASP Top 10 2025: what's changed"
+    },
+    "resume": {
+      "fr": "Le contrôle d'accès défaillant reste le risque n° 1. Les erreurs de configuration montent de la 5e à la 2e place, et deux catégories apparaissent : les failles de la chaîne d'approvisionnement logicielle et la mauvaise gestion des situations anormales. L'injection (SQL, XSS) descend à la 5e place, mais reste la catégorie qui compte le plus de failles publiées. Ce que j'en retiens : les failles les plus fréquentes viennent d'oublis, pas d'attaques sophistiquées.",
+      "en": "Broken access control remains the number one risk. Security misconfiguration climbs from 5th to 2nd place, and two categories are new: software supply chain failures and mishandling of exceptional conditions. Injection (SQL, XSS) drops to 5th place but still has the most published vulnerabilities. My takeaway: the most common flaws come from oversights, not sophisticated attacks."
+    },
+    "source": "OWASP",
+    "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/"
+  }
+]

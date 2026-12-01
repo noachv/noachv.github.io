@@ -232,7 +232,7 @@
     "rythme": "Routine: a few minutes every day to skim what's new, then a closer read of the posts about web vulnerabilities.",
     "synthesesTitre": "My write-ups",
     "conclusionTitre": "Key takeaways",
-    "conclusion": "",
+    "conclusion": "These readings showed me that most web vulnerabilities do not come from sophisticated attacks but from oversights: a missing access check, a bad setting, an outdated PHP version, or data kept for no reason, like the security codes in the Cleverbridge breach. When you build software, responsibility does not stop at the code you write: it includes configuration, updates and the choice of what data to keep. For the association's website, I am going to check which PHP version runs on OVH, make sure every admin page checks permissions, and keep only what is useful from the contact form messages. This watch also confirms that I want to continue in cybersecurity: understanding how applications are attacked is the best way to learn how to protect them.",
     "fluxTitre": "Latest posts from the automated watch",
     "fluxVoir": "See the full watch",
     "lireSynthese": "Source"

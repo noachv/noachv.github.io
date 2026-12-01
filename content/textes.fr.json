@@ -232,7 +232,7 @@
     "rythme": "Rythme : quelques minutes chaque jour pour parcourir les nouveautés, puis une lecture plus attentive des articles qui touchent aux failles web.",
     "synthesesTitre": "Mes synthèses",
     "conclusionTitre": "Ce que j'en retiens",
-    "conclusion": "",
+    "conclusion": "Ces lectures m'ont montré que la plupart des failles web ne viennent pas d'attaques sophistiquées, mais d'oublis : un contrôle de droits manquant, un mauvais réglage, une version de PHP plus à jour, ou une donnée gardée sans raison, comme le cryptogramme dans la fuite Cleverbridge. Quand on développe, la responsabilité ne s'arrête donc pas au code écrit : elle inclut la configuration, les mises à jour et le choix des données que l'on conserve. Pour le site de l'association, je vais vérifier la version de PHP utilisée chez OVH, contrôler que chaque page d'administration vérifie bien les droits, et ne garder des messages du formulaire de contact que ce qui est utile. Cette veille confirme aussi mon envie de poursuivre en cybersécurité : comprendre comment les applications sont attaquées est la meilleure façon d'apprendre à les protéger.",
     "fluxTitre": "Derniers articles de la veille automatique",
     "fluxVoir": "Voir toute la veille",
     "lireSynthese": "Source"
