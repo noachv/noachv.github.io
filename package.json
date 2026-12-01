@@ -8,6 +8,7 @@
     "veille": "node scripts/veille.js",
     "check": "node scripts/check.js",
     "serve": "node scripts/serve.js",
+    "admin": "node scripts/admin.js",
     "dev": "node scripts/build.js && node scripts/serve.js"
   },
   "engines": {

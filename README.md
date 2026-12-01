@@ -31,7 +31,20 @@ node scripts/build.js     # génère le site dans public/
 node scripts/check.js     # vérifie le site généré
 node scripts/serve.js     # sert public/ sur http://localhost:8080
 node scripts/veille.js    # lance la veille à la main
+node scripts/admin.js     # panel d'administration local (http://127.0.0.1:5518/admin)
 ```
+
+## Panel d'administration (local)
+
+`node scripts/admin.js`, puis ouvrir http://127.0.0.1:5518/admin.
+
+- Un interrupteur par projet : **Visible** / **Masqué** (champ `"actif"` de `content/projets.json`).
+  Le site local est régénéré aussitôt ; « Voir le site local » ouvre l'aperçu sur le même port.
+- **Publier en ligne** : commit de `content/projets.json` puis `git push` ; GitHub Actions remet le site en ligne.
+- Un projet masqué n'a plus de carte, plus de page ni de ligne dans le tableau E5 ; ses données sont conservées.
+- Le panel n'est **jamais publié** (il n'est pas dans `public/`) et n'écoute que sur `127.0.0.1`.
+  Chaque action exige un jeton aléatoire créé au démarrage, et les requêtes dont l'hôte n'est pas local
+  sont refusées (protection contre le CSRF et le DNS rebinding).
 
 ## Ajouter un projet
 

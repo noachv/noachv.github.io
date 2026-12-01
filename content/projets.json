@@ -1,6 +1,7 @@
 [
   {
     "slug": "site-association-amis-abu-dis",
+    "actif": true,
     "type": "stage",
     "dates": {
       "debut": "2026-05",
@@ -106,6 +107,7 @@
   },
   {
     "slug": "r3st0-critiques-restaurants",
+    "actif": true,
     "type": "formation",
     "dates": {
       "debut": "2026-09",
@@ -183,6 +185,7 @@
   },
   {
     "slug": "portfolio",
+    "actif": true,
     "type": "personnel",
     "dates": {
       "debut": "2026-11",

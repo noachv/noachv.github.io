@@ -28,6 +28,10 @@ function main() {
       : { majLe: null, erreurs: [], articles: [] }
   };
   validate(ctx);
+  // Projets désactivés depuis le panel d'administration (« actif »: false) : ni carte, ni page, ni ligne E5.
+  const masques = ctx.projets.filter(p => p.actif === false).map(p => p.slug);
+  ctx.projets = ctx.projets.filter(p => p.actif !== false);
+  if (masques.length) console.log("Projets désactivés :", masques.join(", "));
 
   // 1. On repart d'un dossier vide, puis on copie les fichiers statiques (images, documents, icône).
   fs.rmSync(OUT, { recursive: true, force: true });

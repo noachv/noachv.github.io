@@ -332,7 +332,7 @@ function internships(ctx, lang) {
         ${s.details.length ? `<dl class="stage__details">${s.details.map(d => `<div><dt>${esc(d.label)}</dt><dd>${txt(d.valeur)}</dd></div>`).join("")}</dl>` : ""}
         ${s.missions.length ? `<h4>${esc(s.missionsTitre)}</h4>
         <ul class="checklist">${s.missions.map(m => `<li>${txt(m)}</li>`).join("")}</ul>` : ""}
-        ${s.projet ? `<a class="link-arrow" href="${routes[lang].projet(s.projet)}">${esc(t.voirProjet)}</a>` : ""}
+        ${s.projet && ctx.projets.some(p => p.slug === s.projet) ? `<a class="link-arrow" href="${routes[lang].projet(s.projet)}">${esc(t.voirProjet)}</a>` : ""}
       </article>`).join("\n      ")}
     </div>
   </div>
