@@ -3,7 +3,7 @@
   "locale": "en_GB",
   "meta": {
     "titre": "Noa Chevrel · Portfolio · BTS SIO SLAM",
-    "description": "Portfolio of Noa Chevrel, second-year student in the French BTS SIO (software development track): projects, internship, E4 skills and cybersecurity watch."
+    "description": "Portfolio of Noa Chevrel, second-year student in the French BTS SIO (software development track): projects, internship, E5 skills and cybersecurity watch."
   },
   "nav": {
     "skip": "Skip to content",
@@ -14,7 +14,7 @@
     "parcours": "Education",
     "projets": "Projects",
     "stages": "Internships",
-    "synthese": "E4 summary",
+    "synthese": "E5 summary",
     "veille": "Tech watch",
     "contact": "Contact",
     "autreLangue": "Français"
@@ -69,17 +69,17 @@
     "intro": "The BTS SIO (Services Informatiques aux Organisations) is a two-year French higher national diploma that trains technicians to design, deploy and secure an organisation's digital services. The **SLAM** track (software solutions and business applications) focuses on application development.",
     "blocs": [
       {
-        "num": "Block 1 · E4",
+        "num": "Block 1 · E5",
         "titre": "IT service support and delivery",
         "texte": "IT assets, user support, online presence, project work, service delivery and professional development."
       },
       {
-        "num": "Block 2 · E5",
+        "num": "Block 2",
         "titre": "Application design and development",
         "texte": "Requirements analysis, modelling, development, testing, deployment and maintenance of applications."
       },
       {
-        "num": "Block 3 · E6",
+        "num": "Block 3",
         "titre": "Cybersecurity of IT services",
         "texte": "Data protection, application security, digital identity and compliance."
       }
@@ -143,7 +143,7 @@
   "projets": {
     "eyebrow": "",
     "titre": "Projects",
-    "intro": "Each project has its own page: context, goal, role, technologies, outcome, and the E4 skills involved.",
+    "intro": "Each project has its own page: context, goal, role, technologies, outcome, and the E5 skills involved.",
     "filtres": {
       "all": "All",
       "formation": "Coursework",
@@ -198,7 +198,7 @@
     "voirProjet": "View project"
   },
   "synthese": {
-    "eyebrow": "E4 exam",
+    "eyebrow": "E5 exam",
     "titre": "Skills summary",
     "intro": "How my projects map to the six skills of block 1. Each skill is justified in detail on the project's page.",
     "colonneProjet": "Project",
@@ -262,7 +262,7 @@
     "code": "Source code",
     "codePrive": "Source code not public",
     "doc": "Documentation",
-    "competencesTitre": "E4 skills involved",
+    "competencesTitre": "E5 skills involved",
     "competencesIntro": "Each skill is backed by something I can show and explain.",
     "image": "Project screenshot",
     "captures": "Admin interface screenshots"

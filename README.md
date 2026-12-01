@@ -9,12 +9,12 @@ Adresse : https://noachv.github.io
 
 | Dossier / fichier | Rôle | À modifier ? |
 |---|---|---|
-| `content/projets.json` | Projets FR + EN, et justification des compétences E4 (M2) | **Oui** |
+| `content/projets.json` | Projets FR + EN, et justification des compétences E5 (M2) | **Oui** |
 | `content/textes.fr.json`, `content/textes.en.json` | Tous les textes du site (M1) | **Oui** |
 | `content/syntheses.json` | Synthèses de veille rédigées à la main | **Oui** |
 | `content/sources-veille.json` | Flux RSS de la veille automatique (M3) | Oui |
 | `content/site.json` | Nom, contacts, documents, adresse du site | Rarement |
-| `content/competences-e4.json` | Référentiel du bloc 1 (E4) | Non |
+| `content/competences-e5.json` | Référentiel du bloc 1 (E5) | Non |
 | `content/veille.json` | Articles collectés par le robot | **Jamais à la main** |
 | `static/` | Fichiers copiés tels quels : `docs/` (PDF), images, icône | Oui |
 | `src/templates.js` | Modèles HTML de toutes les pages | Code |
@@ -43,7 +43,7 @@ node scripts/veille.js    # lance la veille à la main
    - `liens.code` : une adresse, `""` (pas de bouton) ou `"prive"` (bouton « non public »)
    - `image` : par exemple `/img/gestion-stock.png`, fichier placé dans `static/img/`
    - les textes `fr` et `en`
-   - `competences` : codes du référentiel (`C1.1` à `C6.4`, voir `content/competences-e4.json`)
+   - `competences` : codes du référentiel (`C1.1` à `C6.4`, voir `content/competences-e5.json`)
      avec un « pourquoi » en une ligne, qui correspond à quelque chose que tu peux montrer
 2. `node scripts/build.js`, puis `node scripts/check.js`.
 

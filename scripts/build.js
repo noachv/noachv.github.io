@@ -20,7 +20,7 @@ function main() {
     site,
     textes: Object.fromEntries(LANGS.map(l => [l, readJson(`textes.${l}.json`)])),
     projets: readJson("projets.json"),
-    referentiel: readJson("competences-e4.json"),
+    referentiel: readJson("competences-e5.json"),
     syntheses: readJson("syntheses.json"),
     sources: readJson("sources-veille.json"),
     veille: fs.existsSync(path.join(CONTENT, "veille.json"))

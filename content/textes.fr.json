@@ -3,7 +3,7 @@
   "locale": "fr_FR",
   "meta": {
     "titre": "Noa Chevrel · Portfolio BTS SIO SLAM",
-    "description": "Portfolio de Noa Chevrel, en 2e année de BTS SIO option SLAM : projets, stage, compétences E4 et veille en cybersécurité."
+    "description": "Portfolio de Noa Chevrel, en 2e année de BTS SIO option SLAM : projets, stage, compétences E5 et veille en cybersécurité."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -14,7 +14,7 @@
     "parcours": "Parcours",
     "projets": "Projets",
     "stages": "Stages",
-    "synthese": "Synthèse E4",
+    "synthese": "Synthèse E5",
     "veille": "Veille",
     "contact": "Contact",
     "autreLangue": "English"
@@ -69,17 +69,17 @@
     "intro": "Le BTS Services Informatiques aux Organisations forme en deux ans des techniciens supérieurs capables de concevoir, déployer et sécuriser les services numériques d'une organisation. L'option **SLAM** (Solutions Logicielles et Applications Métiers) est centrée sur le développement d'applications.",
     "blocs": [
       {
-        "num": "Bloc 1 · E4",
+        "num": "Bloc 1 · E5",
         "titre": "Support et mise à disposition de services informatiques",
         "texte": "Patrimoine informatique, assistance, présence en ligne, mode projet, mise à disposition de services et développement professionnel."
       },
       {
-        "num": "Bloc 2 · E5",
+        "num": "Bloc 2",
         "titre": "Conception et développement d'applications",
         "texte": "Analyse du besoin, modélisation, développement, tests, déploiement et maintenance d'applications."
       },
       {
-        "num": "Bloc 3 · E6",
+        "num": "Bloc 3",
         "titre": "Cybersécurité des services informatiques",
         "texte": "Protection des données, sécurisation des applications, identité numérique et conformité."
       }
@@ -143,7 +143,7 @@
   "projets": {
     "eyebrow": "",
     "titre": "Projets",
-    "intro": "Chaque projet a sa page : contexte, objectif, rôle, technologies, résultat, et les compétences E4 mobilisées.",
+    "intro": "Chaque projet a sa page : contexte, objectif, rôle, technologies, résultat, et les compétences E5 mobilisées.",
     "filtres": {
       "all": "Tous",
       "formation": "En formation",
@@ -198,7 +198,7 @@
     "voirProjet": "Voir le projet"
   },
   "synthese": {
-    "eyebrow": "Épreuve E4",
+    "eyebrow": "Épreuve E5",
     "titre": "Tableau de synthèse",
     "intro": "Correspondance entre mes réalisations et les six compétences du bloc 1. Le détail de chaque compétence est justifié sur la page du projet.",
     "colonneProjet": "Réalisation",
@@ -262,7 +262,7 @@
     "code": "Code source",
     "codePrive": "Code source non public",
     "doc": "Documentation",
-    "competencesTitre": "Compétences E4 mobilisées",
+    "competencesTitre": "Compétences E5 mobilisées",
     "competencesIntro": "Chaque compétence est justifiée par un élément que je peux montrer et expliquer.",
     "image": "Capture du projet",
     "captures": "Captures de l'interface d'administration"

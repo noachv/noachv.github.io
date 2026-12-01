@@ -129,7 +129,7 @@ function header(ctx, lang, page) {
   const [i1, i2] = ctx.site.initiales;
   const links = [
     ["about", t.nav.apropos], ["path", t.nav.parcours], ["projects", t.nav.projets],
-    ["internships", t.nav.stages], ["e4", t.nav.synthese], ["watch", t.nav.veille]
+    ["internships", t.nav.stages], ["e5", t.nav.synthese], ["watch", t.nav.veille]
   ];
   return `<a class="skip" href="#contenu">${esc(t.nav.skip)}</a>
 <header class="nav">
@@ -344,7 +344,7 @@ function synthese(ctx, lang) {
   const ref = ctx.referentiel;
   const covers = (p, cat) => p.competences.some(c => c.code.split(".")[0] === cat.code);
   const totals = ref.map(cat => ctx.projets.filter(p => covers(p, cat)).length);
-  return `<section class="section" id="e4">
+  return `<section class="section" id="e5">
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre, t.intro)}
     <ol class="comp-legend">
