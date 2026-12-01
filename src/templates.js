@@ -135,7 +135,7 @@ function header(ctx, lang, page) {
   return `<a class="skip" href="#contenu">${esc(t.nav.skip)}</a>
 <header class="nav">
   <div class="container nav__inner">
-    <a href="${r.home}" class="nav__logo" aria-label="${esc(t.nav.accueil)}">${esc(i1)}<span>${esc(i2)}</span></a>
+    <a href="${r.home}" class="nav__logo" aria-label="${esc(t.nav.accueil)}">${esc(i1)}${esc(i2)}</a>
     <button class="nav__toggle" type="button" aria-label="${esc(t.nav.menu)}" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <nav class="nav__links" id="menu" aria-label="${esc(t.nav.principale)}">
       ${links.map(([id, label]) => `<a href="${pre}#${id}">${esc(label)}</a>`).join("\n      ")}
@@ -190,16 +190,34 @@ function home(ctx, lang) {
   };
 
   function hero() {
+    // Le visuel du héros est un extrait réel de la veille automatique : les 3 dernières publications.
+    const latest = ctx.veille.articles.slice(0, 3);
+    const r = routes[lang];
+    const bulletin = latest.length ? `<aside class="bulletin" aria-label="${esc(t.hero.bulletinTitre)}">
+      <div class="bulletin__head">
+        <p class="bulletin__title">${esc(t.hero.bulletinTitre)}</p>
+        <span class="bulletin__status">${esc(t.hero.bulletinStatut)}</span>
+      </div>
+      <ol class="bulletin__list">
+        ${latest.map(a => `<li class="bulletin__item"><a href="${r.article(a.id)}">
+          <span class="bulletin__meta">${esc(formatDate(a.date, lang) || ctx.textes[lang].veillePage.dateInconnue)} · ${esc(a.source)}</span>
+          <span class="bulletin__name">${esc(a.titre)}</span>
+        </a></li>`).join("\n        ")}
+      </ol>
+      <a class="bulletin__foot link-arrow" href="${r.veille(1)}">${esc(t.hero.bulletinVoir)}</a>
+    </aside>` : "";
     return `<section class="hero">
-  <div class="container hero__text">
-    <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
-    <h1>${esc(site.prenom)} <em>${esc(site.nomFamille)}</em></h1>
-    <p class="hero__title">${esc(t.hero.intitule)}</p>
-    <p class="hero__subtitle">${txt(t.hero.accroche)}</p>
-    <div class="hero__actions">
-      <a href="#projects" class="btn btn--gold">${esc(t.hero.ctaProjets)}</a>
-      ${docs.cv ? `<a href="${site.documents.cv}" class="btn btn--outline" download>${esc(t.hero.ctaCv)}</a>` : ""}
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <h1>${esc(site.prenom)} ${esc(site.nomFamille)}</h1>
+      <p class="hero__title">${esc(t.hero.intitule)}</p>
+      <p class="hero__subtitle">${txt(t.hero.accroche)}</p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--gold">${esc(t.hero.ctaProjets)}</a>
+        ${docs.cv ? `<a href="${site.documents.cv}" class="btn btn--outline" download>${esc(t.hero.ctaCv)}</a>` : ""}
+      </div>
     </div>
+    ${bulletin}
   </div>
 </section>`;
   }
@@ -211,11 +229,11 @@ function about(ctx, lang) {
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre)}
     <div class="about">
-      <div class="about__text reveal">
+      <div class="about__text">
         <p class="lead">${txt(t.lead)}</p>
         ${t.paragraphes.map(p => `<p>${txt(p)}</p>`).join("\n        ")}
       </div>
-      <dl class="about__info reveal">
+      <dl class="about__info">
         ${t.infos.map(i => `<div><dt>${esc(i.label)}</dt><dd>${txt(i.valeur)}</dd></div>`).join("\n        ")}
       </dl>
     </div>
@@ -229,14 +247,14 @@ function path(ctx, lang) {
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre, t.intro)}
     <div class="blocs">
-      ${t.blocs.map(b => `<article class="bloc reveal">
+      ${t.blocs.map(b => `<article class="bloc">
         <p class="bloc__num">${esc(b.num)}</p>
         <h3>${esc(b.titre)}</h3>
         <p>${txt(b.texte)}</p>
       </article>`).join("\n      ")}
     </div>
     <ol class="timeline">
-      ${t.etapes.map(e => `<li class="reveal">
+      ${t.etapes.map(e => `<li>
         <span class="timeline__date">${esc(e.dates)}</span>
         <h3>${esc(e.titre)}</h3>
         <p>${txt(e.lieu)}</p>
@@ -253,14 +271,14 @@ function skills(ctx, lang) {
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre)}
     <div class="skills">
-      ${groupes.map(g => `<div class="skill-group reveal">
+      ${groupes.map(g => `<div class="skill-group">
         <h3>${esc(g.label)}</h3>
         <ul class="tags">${g.items.map(i => `<li>${txt(i)}</li>`).join("")}</ul>
       </div>`).join("\n      ")}
     </div>
     ${t.certifs.length ? `<h3 class="subhead">${esc(t.certifsTitre)}</h3>
     <div class="certifs">
-      ${t.certifs.map(c => `<div class="certif reveal"><h4>${esc(c.titre)}</h4><p>${txt(c.detail)}</p></div>`).join("\n      ")}
+      ${t.certifs.map(c => `<div class="certif"><h4>${esc(c.titre)}</h4><p>${txt(c.detail)}</p></div>`).join("\n      ")}
     </div>` : ""}
   </div>
 </section>`;
@@ -287,7 +305,7 @@ function projectsSection(ctx, lang) {
 function projectCard(ctx, lang, p, i) {
   const t = ctx.textes[lang].projets;
   const c = p[lang];
-  return `<a class="project reveal" href="${routes[lang].projet(p.slug)}" data-type="${esc(p.type)}">
+  return `<a class="project" href="${routes[lang].projet(p.slug)}" data-type="${esc(p.type)}">
         ${p.image ? `<img class="project__cover" src="${esc(safeUrl(p.image))}" alt="" loading="lazy">` : ""}
         <span class="project__body">
           <span class="project__type">${String(i + 1).padStart(2, "0")} · ${esc(t.types[p.type] || p.type)} · ${esc(projectDates(p, lang))}</span>
@@ -305,7 +323,7 @@ function internships(ctx, lang) {
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre)}
     <div class="stages">
-      ${t.liste.map(s => `<article class="stage reveal">
+      ${t.liste.map(s => `<article class="stage">
         <p class="stage__badge">${esc(s.badge)}</p>
         <h3>${esc(s.titre)}</h3>
         <p class="stage__meta">${esc(s.meta)}</p>
@@ -331,7 +349,7 @@ function synthese(ctx, lang) {
     <ol class="comp-legend">
       ${ref.map(c => `<li><b>${esc(c.code)}</b><span>${esc(c[lang])}</span></li>`).join("\n      ")}
     </ol>
-    <div class="table-wrap reveal">
+    <div class="table-wrap">
       <table class="synth">
         <thead><tr><th scope="col">${esc(t.colonneProjet)}</th>${ref.map(c => `<th scope="col"><abbr title="${esc(c[lang])}">${esc(c.code)}</abbr></th>`).join("")}</tr></thead>
         <tbody>
@@ -353,19 +371,19 @@ function watch(ctx, lang) {
   <div class="container">
     ${sectionHead(t.eyebrow, t.titre, t.question)}
     <div class="veille-grid">
-      <article class="reveal"><h3>${esc(t.sujetTitre)}</h3><p class="muted">${txt(t.sujet)}</p></article>
-      <article class="reveal"><h3>${esc(t.pourquoiTitre)}</h3><p class="muted">${txt(t.pourquoi)}</p></article>
+      <article><h3>${esc(t.sujetTitre)}</h3><p class="muted">${txt(t.sujet)}</p></article>
+      <article><h3>${esc(t.pourquoiTitre)}</h3><p class="muted">${txt(t.pourquoi)}</p></article>
     </div>
 
     <h3 class="subhead">${esc(t.methodeTitre)}</h3>
     <div class="tools">
-      ${t.methode.map(m => `<div class="tool reveal"><h4>${esc(m.titre)}</h4><p>${txt(m.texte)}</p></div>`).join("\n      ")}
+      ${t.methode.map(m => `<div class="tool"><h4>${esc(m.titre)}</h4><p>${txt(m.texte)}</p></div>`).join("\n      ")}
     </div>
     <p class="method-note">${txt(t.rythme)}</p>
 
     ${syntheses.length ? `<h3 class="subhead">${esc(t.synthesesTitre)}</h3>
     <ol class="feed">
-      ${syntheses.map(s => `<li class="feed__item reveal">
+      ${syntheses.map(s => `<li class="feed__item">
         <p class="feed__meta">${esc(s.date)} · ${esc(s.categorie[lang])}</p>
         <h4>${esc(s.titre[lang])}</h4>
         <p>${txt(s.resume[lang])}</p>
@@ -379,7 +397,7 @@ function watch(ctx, lang) {
     </ol>` : `<p class="notice">${esc(ctx.textes[lang].veillePage.vide)}</p>`}
     <p><a class="link-arrow" href="${routes[lang].veille(1)}">${esc(t.fluxVoir)}</a></p>
 
-    <aside class="panel reveal">
+    <aside class="panel">
       <h3>${esc(t.conclusionTitre)}</h3>
       <p>${txt(t.conclusion)}</p>
     </aside>

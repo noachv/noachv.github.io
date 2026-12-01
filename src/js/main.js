@@ -1,4 +1,4 @@
-// Comportements de la page : menu mobile, filtres des projets, lien actif, apparition douce.
+// Comportements de la page : menu mobile, filtres des projets, lien actif.
 // Le site reste entièrement utilisable sans JavaScript.
 "use strict";
 (() => {
@@ -41,20 +41,4 @@
     }, { rootMargin: "-45% 0px -50% 0px" });
     $$("main section[id]").forEach(s => spy.observe(s));
   }
-
-  /* Apparition douce des éléments situés plus bas dans la page */
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const reveal = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.remove("is-hidden");
-      reveal.unobserve(entry.target);
-    });
-  }, { threshold: 0.1 });
-  $$(".reveal").forEach(el => {
-    if (el.getBoundingClientRect().top > window.innerHeight) {
-      el.classList.add("is-hidden");
-      reveal.observe(el);
-    }
-  });
 })();
