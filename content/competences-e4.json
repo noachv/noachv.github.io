@@ -1,0 +1,66 @@
+[
+  {
+    "code": "C1",
+    "fr": "Gérer le patrimoine informatique",
+    "en": "Manage IT assets",
+    "items": [
+      { "code": "C1.1", "fr": "Recenser et identifier les ressources numériques", "en": "Inventory and identify digital resources" },
+      { "code": "C1.2", "fr": "Exploiter des référentiels, normes et standards adoptés par le prestataire informatique", "en": "Use the reference frameworks, norms and standards adopted by the IT provider" },
+      { "code": "C1.3", "fr": "Mettre en place et vérifier les niveaux d'habilitation associés à un service", "en": "Set up and check the access rights associated with a service" },
+      { "code": "C1.4", "fr": "Vérifier les conditions de la continuité d'un service informatique", "en": "Check the conditions for IT service continuity" },
+      { "code": "C1.5", "fr": "Gérer des sauvegardes", "en": "Manage backups" },
+      { "code": "C1.6", "fr": "Vérifier le respect des règles d'utilisation des ressources numériques", "en": "Check compliance with the rules for using digital resources" }
+    ]
+  },
+  {
+    "code": "C2",
+    "fr": "Répondre aux incidents et aux demandes d'assistance et d'évolution",
+    "en": "Respond to incidents and to support and change requests",
+    "items": [
+      { "code": "C2.1", "fr": "Collecter, suivre et orienter des demandes", "en": "Collect, track and route requests" },
+      { "code": "C2.2", "fr": "Traiter des demandes concernant les services réseau et système, applicatifs", "en": "Handle requests concerning network, system and application services" },
+      { "code": "C2.3", "fr": "Traiter des demandes concernant les applications", "en": "Handle requests concerning applications" }
+    ]
+  },
+  {
+    "code": "C3",
+    "fr": "Développer la présence en ligne de l'organisation",
+    "en": "Develop the organisation's online presence",
+    "items": [
+      { "code": "C3.1", "fr": "Participer à la valorisation de l'image de l'organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques", "en": "Help promote the organisation's image on digital media, taking legal and economic issues into account" },
+      { "code": "C3.2", "fr": "Référencer les services en ligne de l'organisation et mesurer leur visibilité", "en": "Reference the organisation's online services and measure their visibility" },
+      { "code": "C3.3", "fr": "Participer à l'évolution d'un site Web exploitant les données de l'organisation", "en": "Help develop a website that uses the organisation's data" }
+    ]
+  },
+  {
+    "code": "C4",
+    "fr": "Travailler en mode projet",
+    "en": "Work in project mode",
+    "items": [
+      { "code": "C4.1", "fr": "Analyser les objectifs et les modalités d'organisation d'un projet", "en": "Analyse a project's objectives and organisation" },
+      { "code": "C4.2", "fr": "Planifier les activités", "en": "Plan activities" },
+      { "code": "C4.3", "fr": "Évaluer les indicateurs de suivi d'un projet et analyser les écarts", "en": "Evaluate project monitoring indicators and analyse gaps" }
+    ]
+  },
+  {
+    "code": "C5",
+    "fr": "Mettre à disposition des utilisateurs un service informatique",
+    "en": "Make an IT service available to users",
+    "items": [
+      { "code": "C5.1", "fr": "Réaliser les tests d'intégration et d'acceptation d'un service", "en": "Carry out integration and acceptance tests of a service" },
+      { "code": "C5.2", "fr": "Déployer un service", "en": "Deploy a service" },
+      { "code": "C5.3", "fr": "Accompagner les utilisateurs dans la mise en place d'un service", "en": "Support users in adopting a service" }
+    ]
+  },
+  {
+    "code": "C6",
+    "fr": "Organiser son développement professionnel",
+    "en": "Organise one's professional development",
+    "items": [
+      { "code": "C6.1", "fr": "Mettre en place son environnement d'apprentissage personnel", "en": "Set up a personal learning environment" },
+      { "code": "C6.2", "fr": "Mettre en œuvre des outils et stratégies de veille informationnelle", "en": "Use information-watch tools and strategies" },
+      { "code": "C6.3", "fr": "Gérer son identité professionnelle", "en": "Manage one's professional identity" },
+      { "code": "C6.4", "fr": "Développer son projet professionnel", "en": "Develop one's career plan" }
+    ]
+  }
+]

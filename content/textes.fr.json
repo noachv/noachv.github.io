@@ -1,0 +1,220 @@
+{
+  "lang": "fr",
+  "locale": "fr_FR",
+  "meta": {
+    "titre": "Noa Chevrel · Portfolio BTS SIO SLAM",
+    "description": "Portfolio de Noa Chevrel, en 2e année de BTS SIO option SLAM : projets, stage, compétences E4 et veille en cybersécurité."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "accueil": "Accueil",
+    "principale": "Navigation principale",
+    "menu": "Ouvrir ou fermer le menu",
+    "apropos": "À propos",
+    "parcours": "Parcours",
+    "projets": "Projets",
+    "stages": "Stages",
+    "synthese": "Synthèse E4",
+    "veille": "Veille",
+    "contact": "Contact",
+    "autreLangue": "English"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · BTS SIO option SLAM",
+    "intitule": "BTS SIO SLAM · 2e année",
+    "accroche": "En 2e année de BTS Services Informatiques aux Organisations, option Solutions Logicielles et Applications Métiers, à La Joliverie (Nantes). Je conçois des applications métiers, avec un intérêt marqué pour la cybersécurité.",
+    "ctaProjets": "Voir mes projets",
+    "ctaCv": "Télécharger mon CV"
+  },
+  "apropos": {
+    "eyebrow": "I · À propos",
+    "titre": "Qui suis-je ?",
+    "lead": "Je développe depuis la 6e. Ce qui était un passe-temps est devenu une vocation, et le BTS SIO option SLAM était le chemin naturel pour en faire mon métier.",
+    "paragraphes": [
+      "Aujourd'hui, ce que je préfère, c'est concevoir des applications métiers : comprendre le besoin d'une organisation et y répondre avec un outil fiable et simple à utiliser. En stage de première année, j'ai développé seul le site internet d'une association de Rezé, de la conception à la mise en ligne.",
+      "Après le BTS, je souhaite poursuivre mes études dans la **cybersécurité**, à partir de septembre 2027."
+    ],
+    "infos": [
+      { "label": "Localisation", "valeur": "Nantes (44)" },
+      { "label": "Établissement", "valeur": "La Joliverie, Saint-Sébastien-sur-Loire" },
+      { "label": "Projet", "valeur": "Poursuite d'études en cybersécurité" },
+      { "label": "Langues", "valeur": "Français · Anglais courant" },
+      { "label": "Permis", "valeur": "Permis B · véhiculé" },
+      { "label": "Centres d'intérêt", "valeur": "Sport · Musique · Jeux vidéo" }
+    ]
+  },
+  "parcours": {
+    "eyebrow": "II · Parcours",
+    "titre": "Le BTS SIO, option SLAM",
+    "intro": "Le BTS Services Informatiques aux Organisations forme en deux ans des techniciens supérieurs capables de concevoir, déployer et sécuriser les services numériques d'une organisation. L'option **SLAM** (Solutions Logicielles et Applications Métiers) est centrée sur le développement d'applications.",
+    "blocs": [
+      { "num": "Bloc 1 · E4", "titre": "Support et mise à disposition de services informatiques", "texte": "Patrimoine informatique, assistance, présence en ligne, mode projet, mise à disposition de services et développement professionnel." },
+      { "num": "Bloc 2 · E5", "titre": "Conception et développement d'applications", "texte": "Analyse du besoin, modélisation, développement, tests, déploiement et maintenance d'applications." },
+      { "num": "Bloc 3 · E6", "titre": "Cybersécurité des services informatiques", "texte": "Protection des données, sécurisation des applications, identité numérique et conformité." }
+    ],
+    "etapes": [
+      { "dates": "2025 — 2027", "titre": "BTS SIO option SLAM", "lieu": "La Joliverie, Saint-Sébastien-sur-Loire" },
+      { "dates": "2025", "titre": "Baccalauréat général", "lieu": "Spécialités Mathématiques et Numérique et Sciences Informatiques (NSI)" }
+    ]
+  },
+  "competences": {
+    "eyebrow": "III · Compétences",
+    "titre": "Compétences techniques",
+    "groupes": [
+      { "label": "Langages", "items": ["HTML", "CSS", "JavaScript", "PHP", "[À COMPLÉTER]"] },
+      { "label": "Bases de données", "items": ["[À COMPLÉTER]"] },
+      { "label": "Outils", "items": ["Git / GitHub", "[À COMPLÉTER]"] },
+      { "label": "Hébergement et déploiement", "items": ["OVH", "GitHub Pages", "GitHub Actions"] }
+    ],
+    "certifsTitre": "Certifications",
+    "certifs": []
+  },
+  "projets": {
+    "eyebrow": "IV · Réalisations",
+    "titre": "Projets",
+    "intro": "Chaque projet a sa page : contexte, objectif, rôle, technologies, résultat, et les compétences E4 mobilisées.",
+    "filtres": { "all": "Tous", "formation": "En formation", "stage": "En stage", "personnel": "Personnels" },
+    "types": { "formation": "Formation", "stage": "Stage", "personnel": "Personnel" },
+    "voir": "Voir le projet",
+    "filtrer": "Filtrer les projets"
+  },
+  "stages": {
+    "eyebrow": "V · Expériences",
+    "titre": "Stages",
+    "liste": [
+      {
+        "badge": "1re année",
+        "titre": "Les Amis d'Abu Dis Solidarité Palestine",
+        "meta": "Association de solidarité internationale · Rezé (44) · mai — juin 2026 · 4 semaines",
+        "texte": "Association rezéenne qui crée un lien entre Rezé et la ville d'Abu Dis, en Palestine : marchés solidaires, conférences, rencontres culturelles et soutien à des initiatives locales. Elle avait besoin d'un site pour informer le public et faire connaître ses actions.",
+        "details": [
+          { "label": "Tuteur", "valeur": "Mon professeur principal" },
+          { "label": "Environnement", "valeur": "HTML, CSS, JavaScript, PHP · hébergement OVH" }
+        ],
+        "missionsTitre": "Missions réalisées (seul, de A à Z)",
+        "missions": [
+          "Recueil des besoins de l'association et conception du site",
+          "Développement du site, entièrement fait main : accueil, actualités, agenda des événements, galerie et formulaire de contact",
+          "Interface d'administration permettant à l'association de gérer elle-même tout le contenu du site",
+          "Mise en ligne sur un hébergement OVH (aadsp44.fr)"
+        ],
+        "projet": "site-association-amis-abu-dis"
+      },
+      {
+        "badge": "2e année",
+        "titre": "Stage à venir",
+        "meta": "2027",
+        "texte": "Mon stage de deuxième année aura lieu en 2027. Cette section sera complétée avec l'entreprise d'accueil et les missions réalisées.",
+        "details": [],
+        "missions": []
+      }
+    ],
+    "voirProjet": "Voir le projet"
+  },
+  "synthese": {
+    "eyebrow": "VI · Épreuve E4",
+    "titre": "Tableau de synthèse",
+    "intro": "Correspondance entre mes réalisations et les six compétences du bloc 1. Le détail de chaque compétence est justifié sur la page du projet.",
+    "colonneProjet": "Réalisation",
+    "total": "Total",
+    "couverte": "Compétence mobilisée",
+    "telecharger": "Télécharger le tableau officiel (PDF)"
+  },
+  "veille": {
+    "eyebrow": "VII · Veille technologique",
+    "titre": "Les failles des applications web : le Top 10 OWASP",
+    "question": "Quelles sont les vulnérabilités les plus exploitées dans les applications web, comment évoluent-elles, et comment un développeur peut-il s'en protéger dès l'écriture du code ?",
+    "sujetTitre": "Le sujet",
+    "sujet": "L'OWASP (Open Worldwide Application Security Project) est une fondation à but non lucratif qui publie le Top 10 des risques de sécurité les plus critiques pour les applications web, établi à partir de données réelles et mis à jour régulièrement. Contrôle d'accès défaillant, injections SQL, XSS, mauvaises configurations, composants obsolètes : ces failles sont à l'origine de nombreuses fuites de données, et la plupart se jouent directement dans le code.",
+    "pourquoiTitre": "Pourquoi ce sujet ?",
+    "pourquoi": "En tant que développeur, c'est mon code qui sera attaqué. Pendant mon stage, j'ai développé seul un site en PHP avec une interface d'administration : comprendre ces failles me permet de mieux protéger ce type d'application. C'est aussi le lien direct avec la cybersécurité, le domaine dans lequel je souhaite poursuivre mes études.",
+    "methodeTitre": "Ma méthode de veille",
+    "methode": [
+      { "titre": "Veille automatique", "texte": "Ce site récupère chaque jour les nouvelles publications de mes sources et les classe sur la page Veille." },
+      { "titre": "Sources de référence", "texte": "[À COMPLÉTER : par exemple OWASP, CERT-FR, cybermalveillance.gouv.fr]" },
+      { "titre": "Actualité", "texte": "[À COMPLÉTER : les sites, newsletters ou comptes que tu suis vraiment]" },
+      { "titre": "Pratique", "texte": "[À COMPLÉTER : par exemple Root-Me ou PortSwigger Web Security Academy, si tu les utilises]" }
+    ],
+    "rythme": "[À COMPLÉTER : ton rythme de veille, par exemple 2 heures par semaine]",
+    "synthesesTitre": "Mes synthèses",
+    "conclusionTitre": "Ce que j'en retiens",
+    "conclusion": "[À COMPLÉTER : à rédiger à la fin, ce que tu as appris et ce que cette veille a changé dans ta façon de coder]",
+    "fluxTitre": "Derniers articles de la veille automatique",
+    "fluxVoir": "Voir toute la veille",
+    "lireSynthese": "Source"
+  },
+  "contact": {
+    "eyebrow": "VIII · Contact",
+    "titre": "Me contacter",
+    "accroche": "Une question sur un de mes projets ou une formation à me proposer ? Je réponds rapidement.",
+    "email": "E-mail",
+    "github": "GitHub",
+    "discord": "Discord"
+  },
+  "projet": {
+    "retour": "Retour aux projets",
+    "dates": "Dates",
+    "equipe": "Équipe",
+    "seul": "Projet réalisé seul",
+    "enEquipe": "En équipe de {n}",
+    "technos": "Technologies",
+    "contexte": "Contexte",
+    "objectif": "Objectif",
+    "role": "Mon rôle",
+    "resultat": "Résultat",
+    "liens": "Liens",
+    "site": "Voir le site",
+    "code": "Code source",
+    "codePrive": "Code source non public",
+    "doc": "Documentation",
+    "competencesTitre": "Compétences E4 mobilisées",
+    "competencesIntro": "Chaque compétence est justifiée par un élément que je peux montrer et expliquer.",
+    "image": "Capture du projet"
+  },
+  "veillePage": {
+    "titre": "Veille automatique en cybersécurité",
+    "description": "Les dernières publications de sources de référence en cybersécurité, récupérées automatiquement chaque jour.",
+    "intro": "Cette page est mise à jour automatiquement chaque jour : un robot lit les flux RSS de mes sources, enregistre les nouveaux articles sans doublon, puis reconstruit le site.",
+    "sources": "Sources :",
+    "majLe": "Dernier ajout :",
+    "vide": "Aucun article pour le moment. La première collecte aura lieu lors de la prochaine mise à jour automatique.",
+    "erreur": "Certaines sources n'ont pas pu être lues lors de la dernière mise à jour :",
+    "precedent": "Page précédente",
+    "suivant": "Page suivante",
+    "page": "Page {n} sur {total}",
+    "pagination": "Pagination",
+    "lireSource": "Lire l'article sur le site de la source",
+    "retour": "Retour à la veille",
+    "dateInconnue": "Date inconnue",
+    "avertissement": "Résumé fourni par la source. Le contenu complet est disponible sur son site."
+  },
+  "footer": {
+    "mentions": "Mentions légales",
+    "confidentialite": "Confidentialité"
+  },
+  "legal": {
+    "titre": "Mentions légales",
+    "description": "Mentions légales du portfolio de Noa Chevrel.",
+    "sections": [
+      { "titre": "Éditeur du site", "paragraphes": ["Noa Chevrel, particulier, en BTS SIO option SLAM.", "Contact : {email}", "Directeur de la publication : Noa Chevrel."] },
+      { "titre": "Hébergement", "paragraphes": ["GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · [github.com](https://github.com)"] },
+      { "titre": "Propriété intellectuelle", "paragraphes": ["Les textes et visuels de ce site appartiennent à Noa Chevrel, sauf mention contraire. Les marques et logos cités appartiennent à leurs propriétaires. Les articles de la veille automatique appartiennent à leurs sources, citées et liées sur chaque page."] },
+      { "titre": "Liens externes", "paragraphes": ["Les liens vers d'autres sites sont fournis à titre d'information. Leur contenu n'engage pas la responsabilité de l'éditeur."] }
+    ]
+  },
+  "confidentialite": {
+    "titre": "Politique de confidentialité",
+    "description": "Données personnelles traitées par le portfolio de Noa Chevrel.",
+    "sections": [
+      { "titre": "Ce que ce site ne fait pas", "paragraphes": ["Ce site ne dépose aucun cookie, n'utilise aucun outil de statistiques ni de publicité, et ne contient aucun formulaire. Aucune donnée n'est envoyée à un service tiers depuis votre navigateur."] },
+      { "titre": "Hébergement", "paragraphes": ["Le site est hébergé par GitHub Pages. GitHub peut enregistrer l'adresse IP des visiteurs pour des raisons de sécurité. Voir la [déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)."] },
+      { "titre": "Si vous me contactez", "paragraphes": ["Si vous m'écrivez par e-mail ou sur Discord, votre message sert uniquement à vous répondre et n'est transmis à personne."] },
+      { "titre": "Vos droits", "paragraphes": ["Vous disposez d'un droit d'accès, de rectification et d'effacement de vos données, à exercer à l'adresse {email}. Vous pouvez aussi adresser une réclamation à la [CNIL](https://www.cnil.fr)."] }
+    ]
+  },
+  "e404": {
+    "titre": "Page introuvable",
+    "texte": "Cette page n'existe pas ou a été déplacée.",
+    "retour": "Retour à l'accueil"
+  }
+}

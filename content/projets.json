@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "site-association-amis-abu-dis",
+    "type": "stage",
+    "dates": { "debut": "2026-05", "fin": "2026-06" },
+    "equipe": "seul",
+    "technos": ["HTML", "CSS", "JavaScript", "PHP", "OVH"],
+    "image": "",
+    "liens": {
+      "site": "https://aadsp44.fr",
+      "code": "prive",
+      "doc": ""
+    },
+    "fr": {
+      "titre": "Site internet de l'association Les Amis d'Abu Dis",
+      "resume": "Conception, développement et mise en ligne du site de l'association Les Amis d'Abu Dis Solidarité Palestine, à Rezé.",
+      "duree": "Stage de 1re année · 4 semaines",
+      "contexte": "L'association organise des marchés solidaires, des conférences et des rencontres culturelles. Elle avait besoin d'un site pour présenter ses actions, annoncer ses événements et être contactée facilement, en restant autonome pour le mettre à jour.",
+      "objectif": "Donner à l'association un site qu'elle peut gérer entièrement elle-même : présentation, actualités, agenda des événements, galerie et contact.",
+      "role": "J'ai réalisé le projet seul, de A à Z : recueil des besoins, conception, développement du front office fait main et de l'interface d'administration en PHP, puis mise en ligne sur un hébergement OVH.",
+      "resultat": "Le site est en ligne sur aadsp44.fr. L'association gère tout son contenu depuis l'interface d'administration. Le code source n'est pas public."
+    },
+    "en": {
+      "titre": "Website for the association Les Amis d'Abu Dis",
+      "resume": "Design, development and launch of the website of Les Amis d'Abu Dis Solidarité Palestine, a non-profit based in Rezé, France.",
+      "duree": "First-year internship · 4 weeks",
+      "contexte": "The association runs solidarity markets, talks and cultural events. It needed a website to present its work, announce its events and be easy to contact, while being able to update it on its own.",
+      "objectif": "Give the association a website it can fully manage itself: presentation, news, events calendar, gallery and contact.",
+      "role": "I carried out the whole project on my own: gathering requirements, design, development of the hand-coded front end and of the PHP admin interface, then deployment on OVH hosting.",
+      "resultat": "The website is live at aadsp44.fr. The association manages all of its content from the admin interface. The source code is not public."
+    },
+    "competences": [
+      { "code": "C3.1", "pourquoi": { "fr": "Le site présente l'association, ses actions et ses événements au public.", "en": "The website presents the association, its work and its events to the public." } },
+      { "code": "C3.3", "pourquoi": { "fr": "Les actualités, l'agenda et la galerie sont alimentés par l'association depuis l'interface d'administration.", "en": "News, calendar and gallery are fed by the association through the admin interface." } },
+      { "code": "C4.1", "pourquoi": { "fr": "J'ai recueilli les besoins de l'association avant de concevoir le site.", "en": "I gathered the association's requirements before designing the website." } },
+      { "code": "C5.2", "pourquoi": { "fr": "J'ai mis le site en ligne sur un hébergement OVH (aadsp44.fr).", "en": "I deployed the website on OVH hosting (aadsp44.fr)." } }
+    ]
+  },
+  {
+    "slug": "portfolio",
+    "type": "personnel",
+    "dates": { "debut": "2026-11", "fin": "2026-12" },
+    "equipe": "seul",
+    "technos": ["HTML", "CSS", "JavaScript", "Node.js", "GitHub Actions", "GitHub Pages"],
+    "image": "",
+    "liens": {
+      "site": "https://noachv.github.io",
+      "code": "https://github.com/noachv/noachv.github.io",
+      "doc": ""
+    },
+    "fr": {
+      "titre": "Portfolio bilingue avec veille automatique",
+      "resume": "Ce site : un portfolio en français et en anglais, généré à partir d'un seul fichier de données, avec une veille cybersécurité mise à jour automatiquement.",
+      "duree": "Projet personnel",
+      "contexte": "Présenter mon parcours, mes projets et ma veille pour l'épreuve E4 et pour mes candidatures en cybersécurité.",
+      "objectif": "Un site rapide, accessible et facile à maintenir : ajouter un projet ne demande de modifier qu'un seul fichier.",
+      "role": "[À COMPLÉTER : confirme cette formulation] Conception, choix des contenus et des technologies. Développement réalisé avec l'aide d'un assistant IA (Claude Code), dont je peux expliquer chaque partie.",
+      "resultat": "Site statique généré par un script Node.js et déployé sur GitHub Pages par GitHub Actions, qui récupère aussi chaque jour les publications de sources de veille en cybersécurité."
+    },
+    "en": {
+      "titre": "Bilingual portfolio with automated tech watch",
+      "resume": "This website: a French and English portfolio generated from a single data file, with a cybersecurity watch that updates itself.",
+      "duree": "Personal project",
+      "contexte": "Present my background, projects and tech watch for the E4 exam and for my cybersecurity applications.",
+      "objectif": "A fast, accessible and easy-to-maintain website: adding a project only requires editing one file.",
+      "role": "[À COMPLÉTER : confirme cette formulation] Design, choice of content and technologies. Development done with the help of an AI assistant (Claude Code); I can explain every part of it.",
+      "resultat": "Static website generated by a Node.js script and deployed to GitHub Pages by GitHub Actions, which also fetches new posts from cybersecurity sources every day."
+    },
+    "competences": [
+      { "code": "C3.2", "pourquoi": { "fr": "Chaque page a son titre, sa description et ses balises de partage, et le site fournit un sitemap.", "en": "Every page has its own title, description and sharing tags, and the site provides a sitemap." } },
+      { "code": "C5.2", "pourquoi": { "fr": "Le site est déployé automatiquement sur GitHub Pages à chaque modification.", "en": "The site is automatically deployed to GitHub Pages on every change." } },
+      { "code": "C6.2", "pourquoi": { "fr": "La veille automatique récupère chaque jour les publications de sources cyber.", "en": "The automated watch fetches new posts from cybersecurity sources every day." } },
+      { "code": "C6.3", "pourquoi": { "fr": "Le site présente mon parcours, mes projets et mes contacts professionnels.", "en": "The site presents my background, projects and professional contacts." } }
+    ]
+  }
+]

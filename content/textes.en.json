@@ -1,0 +1,220 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "meta": {
+    "titre": "Noa Chevrel · Portfolio · BTS SIO SLAM",
+    "description": "Portfolio of Noa Chevrel, second-year student in the French BTS SIO (software development track): projects, internship, E4 skills and cybersecurity watch."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "accueil": "Home",
+    "principale": "Main navigation",
+    "menu": "Open or close the menu",
+    "apropos": "About",
+    "parcours": "Education",
+    "projets": "Projects",
+    "stages": "Internships",
+    "synthese": "E4 summary",
+    "veille": "Tech watch",
+    "contact": "Contact",
+    "autreLangue": "Français"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · BTS SIO, SLAM track",
+    "intitule": "BTS SIO SLAM · Second year",
+    "accroche": "Second year of the French BTS SIO (IT services for organisations), software and business applications track, at La Joliverie (Nantes). I build business applications, with a strong interest in cybersecurity.",
+    "ctaProjets": "See my projects",
+    "ctaCv": "Download my CV"
+  },
+  "apropos": {
+    "eyebrow": "I · About",
+    "titre": "About me",
+    "lead": "I have been coding since I was eleven. What started as a hobby became a calling, and the BTS SIO software track was the natural way to make it my job.",
+    "paragraphes": [
+      "What I enjoy most today is building business applications: understanding what an organisation needs and answering it with a reliable, easy-to-use tool. During my first-year internship, I built a website for a non-profit in Rezé on my own, from design to launch.",
+      "After the BTS, I want to continue my studies in **cybersecurity**, starting in September 2027."
+    ],
+    "infos": [
+      { "label": "Location", "valeur": "Nantes, France" },
+      { "label": "School", "valeur": "La Joliverie, Saint-Sébastien-sur-Loire" },
+      { "label": "Next step", "valeur": "Further studies in cybersecurity" },
+      { "label": "Languages", "valeur": "French · Fluent English" },
+      { "label": "Driving licence", "valeur": "Full licence · own car" },
+      { "label": "Interests", "valeur": "Sport · Music · Video games" }
+    ]
+  },
+  "parcours": {
+    "eyebrow": "II · Education",
+    "titre": "The BTS SIO, SLAM track",
+    "intro": "The BTS SIO (Services Informatiques aux Organisations) is a two-year French higher national diploma that trains technicians to design, deploy and secure an organisation's digital services. The **SLAM** track (software solutions and business applications) focuses on application development.",
+    "blocs": [
+      { "num": "Block 1 · E4", "titre": "IT service support and delivery", "texte": "IT assets, user support, online presence, project work, service delivery and professional development." },
+      { "num": "Block 2 · E5", "titre": "Application design and development", "texte": "Requirements analysis, modelling, development, testing, deployment and maintenance of applications." },
+      { "num": "Block 3 · E6", "titre": "Cybersecurity of IT services", "texte": "Data protection, application security, digital identity and compliance." }
+    ],
+    "etapes": [
+      { "dates": "2025 — 2027", "titre": "BTS SIO, SLAM track", "lieu": "La Joliverie, Saint-Sébastien-sur-Loire" },
+      { "dates": "2025", "titre": "French general baccalaureate", "lieu": "Majors: Mathematics and Computer Science (NSI)" }
+    ]
+  },
+  "competences": {
+    "eyebrow": "III · Skills",
+    "titre": "Technical skills",
+    "groupes": [
+      { "label": "Languages", "items": ["HTML", "CSS", "JavaScript", "PHP", "[À COMPLÉTER]"] },
+      { "label": "Databases", "items": ["[À COMPLÉTER]"] },
+      { "label": "Tools", "items": ["Git / GitHub", "[À COMPLÉTER]"] },
+      { "label": "Hosting and deployment", "items": ["OVH", "GitHub Pages", "GitHub Actions"] }
+    ],
+    "certifsTitre": "Certifications",
+    "certifs": []
+  },
+  "projets": {
+    "eyebrow": "IV · Work",
+    "titre": "Projects",
+    "intro": "Each project has its own page: context, goal, role, technologies, outcome, and the E4 skills involved.",
+    "filtres": { "all": "All", "formation": "Coursework", "stage": "Internship", "personnel": "Personal" },
+    "types": { "formation": "Coursework", "stage": "Internship", "personnel": "Personal" },
+    "voir": "View project",
+    "filtrer": "Filter projects"
+  },
+  "stages": {
+    "eyebrow": "V · Experience",
+    "titre": "Internships",
+    "liste": [
+      {
+        "badge": "First year",
+        "titre": "Les Amis d'Abu Dis Solidarité Palestine",
+        "meta": "International solidarity non-profit · Rezé, France · May — June 2026 · 4 weeks",
+        "texte": "A Rezé-based association that links Rezé with the town of Abu Dis, in Palestine: solidarity markets, talks, cultural events and support for local initiatives. It needed a website to inform the public and promote its work.",
+        "details": [
+          { "label": "Supervisor", "valeur": "My form tutor" },
+          { "label": "Stack", "valeur": "HTML, CSS, JavaScript, PHP · OVH hosting" }
+        ],
+        "missionsTitre": "What I did (alone, end to end)",
+        "missions": [
+          "Gathered the association's requirements and designed the website",
+          "Built the whole website by hand: home page, news, events calendar, gallery and contact form",
+          "Admin interface so the association can manage all of the site's content itself",
+          "Deployed the site on OVH hosting (aadsp44.fr)"
+        ],
+        "projet": "site-association-amis-abu-dis"
+      },
+      {
+        "badge": "Second year",
+        "titre": "Upcoming internship",
+        "meta": "2027",
+        "texte": "My second-year internship will take place in 2027. This section will be updated with the host company and my assignments.",
+        "details": [],
+        "missions": []
+      }
+    ],
+    "voirProjet": "View project"
+  },
+  "synthese": {
+    "eyebrow": "VI · E4 exam",
+    "titre": "Skills summary",
+    "intro": "How my projects map to the six skills of block 1. Each skill is justified in detail on the project's page.",
+    "colonneProjet": "Project",
+    "total": "Total",
+    "couverte": "Skill used",
+    "telecharger": "Download the official table (PDF, in French)"
+  },
+  "veille": {
+    "eyebrow": "VII · Tech watch",
+    "titre": "Web application vulnerabilities: the OWASP Top 10",
+    "question": "Which vulnerabilities are most exploited in web applications, how are they changing, and how can a developer prevent them while writing code?",
+    "sujetTitre": "The topic",
+    "sujet": "OWASP (Open Worldwide Application Security Project) is a non-profit foundation that publishes the Top 10 most critical security risks for web applications, based on real-world data and updated regularly. Broken access control, SQL injection, XSS, misconfiguration, outdated components: these flaws cause many data breaches, and most of them are decided in the code.",
+    "pourquoiTitre": "Why this topic?",
+    "pourquoi": "As a developer, my code is what gets attacked. During my internship I built a PHP website with an admin interface on my own: understanding these flaws helps me protect this kind of application. It is also the direct link to cybersecurity, the field I want to study next.",
+    "methodeTitre": "How I keep watch",
+    "methode": [
+      { "titre": "Automated watch", "texte": "This site fetches new posts from my sources every day and lists them on the Tech watch page." },
+      { "titre": "Reference sources", "texte": "[À COMPLÉTER : par exemple OWASP, CERT-FR, cybermalveillance.gouv.fr]" },
+      { "titre": "News", "texte": "[À COMPLÉTER : les sites, newsletters ou comptes que tu suis vraiment]" },
+      { "titre": "Practice", "texte": "[À COMPLÉTER : par exemple Root-Me ou PortSwigger Web Security Academy, si tu les utilises]" }
+    ],
+    "rythme": "[À COMPLÉTER : ton rythme de veille, par exemple 2 heures par semaine]",
+    "synthesesTitre": "My write-ups",
+    "conclusionTitre": "Key takeaways",
+    "conclusion": "[À COMPLÉTER : à rédiger à la fin, ce que tu as appris et ce que cette veille a changé dans ta façon de coder]",
+    "fluxTitre": "Latest posts from the automated watch",
+    "fluxVoir": "See the full watch",
+    "lireSynthese": "Source"
+  },
+  "contact": {
+    "eyebrow": "VIII · Contact",
+    "titre": "Get in touch",
+    "accroche": "A question about one of my projects, or a programme to suggest? I reply quickly.",
+    "email": "Email",
+    "github": "GitHub",
+    "discord": "Discord"
+  },
+  "projet": {
+    "retour": "Back to projects",
+    "dates": "Dates",
+    "equipe": "Team",
+    "seul": "Solo project",
+    "enEquipe": "Team of {n}",
+    "technos": "Technologies",
+    "contexte": "Context",
+    "objectif": "Goal",
+    "role": "My role",
+    "resultat": "Outcome",
+    "liens": "Links",
+    "site": "Visit the website",
+    "code": "Source code",
+    "codePrive": "Source code not public",
+    "doc": "Documentation",
+    "competencesTitre": "E4 skills involved",
+    "competencesIntro": "Each skill is backed by something I can show and explain.",
+    "image": "Project screenshot"
+  },
+  "veillePage": {
+    "titre": "Automated cybersecurity watch",
+    "description": "The latest posts from reference cybersecurity sources, fetched automatically every day.",
+    "intro": "This page updates itself every day: a bot reads my sources' RSS feeds, stores new posts without duplicates, then rebuilds the site. Posts are shown in their original language.",
+    "sources": "Sources:",
+    "majLe": "Last addition:",
+    "vide": "No posts yet. The first collection will happen at the next automatic update.",
+    "erreur": "Some sources could not be read during the last update:",
+    "precedent": "Previous page",
+    "suivant": "Next page",
+    "page": "Page {n} of {total}",
+    "pagination": "Pagination",
+    "lireSource": "Read the full post on the source's website",
+    "retour": "Back to the tech watch",
+    "dateInconnue": "Unknown date",
+    "avertissement": "Summary provided by the source. The full content is available on its website."
+  },
+  "footer": {
+    "mentions": "Legal notice",
+    "confidentialite": "Privacy"
+  },
+  "legal": {
+    "titre": "Legal notice",
+    "description": "Legal notice for Noa Chevrel's portfolio.",
+    "sections": [
+      { "titre": "Publisher", "paragraphes": ["Noa Chevrel, private individual, BTS SIO student (SLAM track).", "Contact: {email}", "Publication director: Noa Chevrel."] },
+      { "titre": "Hosting", "paragraphes": ["GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States · [github.com](https://github.com)"] },
+      { "titre": "Intellectual property", "paragraphes": ["The texts and visuals on this site belong to Noa Chevrel unless stated otherwise. Trademarks and logos belong to their owners. Posts in the automated watch belong to their sources, which are credited and linked on every page."] },
+      { "titre": "External links", "paragraphes": ["Links to other websites are provided for information only. The publisher is not responsible for their content."] }
+    ]
+  },
+  "confidentialite": {
+    "titre": "Privacy policy",
+    "description": "Personal data processed by Noa Chevrel's portfolio.",
+    "sections": [
+      { "titre": "What this site does not do", "paragraphes": ["This site sets no cookies, uses no analytics or advertising tools, and has no forms. Your browser sends no data to any third-party service."] },
+      { "titre": "Hosting", "paragraphes": ["The site is hosted on GitHub Pages. GitHub may log visitors' IP addresses for security purposes. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)."] },
+      { "titre": "If you contact me", "paragraphes": ["If you write to me by email or on Discord, your message is only used to reply to you and is never shared."] },
+      { "titre": "Your rights", "paragraphes": ["You have the right to access, correct and delete your data by writing to {email}. You can also lodge a complaint with the French data protection authority, the [CNIL](https://www.cnil.fr)."] }
+    ]
+  },
+  "e404": {
+    "titre": "Page not found",
+    "texte": "This page does not exist or has moved.",
+    "retour": "Back to the home page"
+  }
+}

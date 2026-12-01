@@ -1,0 +1,7 @@
+# Fins de ligne LF partout : évite des différences inutiles entre Windows et le robot de veille (Linux).
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary

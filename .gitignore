@@ -1,0 +1,16 @@
+# Site généré : reconstruit à chaque build, jamais commité
+public/
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Configuration locale de l'éditeur / assistant
+.claude/
+
+# Dépendances et fichiers système
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

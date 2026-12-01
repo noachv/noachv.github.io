@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://noachv.github.io",
+  "nom": "Noa Chevrel",
+  "prenom": "Noa",
+  "nomFamille": "Chevrel",
+  "initiales": "NC",
+  "contact": {
+    "email": "chevrel.noa07@gmail.com",
+    "github": "noachv",
+    "discord": "nasco07"
+  },
+  "documents": {
+    "cv": "/docs/CV-Noa-Chevrel.pdf",
+    "tableau": "/docs/tableau-de-synthese-E4.pdf"
+  },
+  "veilleParPage": 20
+}
