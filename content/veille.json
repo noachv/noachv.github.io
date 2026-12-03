@@ -1,7 +1,15 @@
 {
-  "majLe": "2026-12-01T15:01:39.873Z",
+  "majLe": "2026-12-03T06:48:25.831Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "b2386849d95c",
+      "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "date": "2026-12-02T00:00:00.000Z",
+      "description": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La...",
+      "source": "CERT-FR · Alertes"
+    },
     {
       "id": "b2749a5347d1",
       "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
