@@ -1,7 +1,23 @@
 {
-  "majLe": "2026-12-03T06:48:25.831Z",
+  "majLe": "2026-12-07T18:55:41.996Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "6f43a8dc7afe",
+      "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+      "source": "CERT-FR · Alertes"
+    },
+    {
+      "id": "74e9241038b2",
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "source": "CERT-FR · Actualités"
+    },
     {
       "id": "b2386849d95c",
       "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
