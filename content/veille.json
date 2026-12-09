@@ -1,7 +1,15 @@
 {
-  "majLe": "2026-12-07T18:55:41.996Z",
+  "majLe": "2026-12-09T20:24:51.773Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "daed721da8c3",
+      "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "description": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
+      "source": "CERT-FR · Alertes"
+    },
     {
       "id": "6f43a8dc7afe",
       "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
