@@ -1,7 +1,23 @@
 {
-  "majLe": "2026-12-15T01:11:46.384Z",
+  "majLe": "2026-12-18T12:21:58.914Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "55e607a0cea2",
+      "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "description": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
+      "source": "CERT-FR · Alertes"
+    },
+    {
+      "id": "4b1dc276d57b",
+      "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "description": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
+      "source": "CERT-FR · Actualités"
+    },
     {
       "id": "d6c425527530",
       "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
