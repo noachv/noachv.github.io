@@ -1,7 +1,15 @@
 {
-  "majLe": "2026-12-18T12:21:58.914Z",
+  "majLe": "2026-12-19T11:45:45.003Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "76da2405e29d",
+      "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "description": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+      "source": "CERT-FR · Alertes"
+    },
     {
       "id": "55e607a0cea2",
       "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
