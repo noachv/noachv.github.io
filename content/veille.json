@@ -1,7 +1,15 @@
 {
-  "majLe": "2026-12-19T11:45:45.003Z",
+  "majLe": "2026-12-25T13:26:29.914Z",
   "erreurs": [],
   "articles": [
+    {
+      "id": "95037c379466",
+      "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "2026-12-24T00:00:00.000Z",
+      "description": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "source": "CERT-FR · Alertes"
+    },
     {
       "id": "76da2405e29d",
       "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
